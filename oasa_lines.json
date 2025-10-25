@@ -1,0 +1,1846 @@
+[
+  {
+    "LineCode": "1151",
+    "LineID": "021"
+  },
+  {
+    "LineCode": "1574",
+    "LineID": "021"
+  },
+  {
+    "LineCode": "1575",
+    "LineID": "021"
+  },
+  {
+    "LineCode": "1578",
+    "LineID": "022"
+  },
+  {
+    "LineCode": "1579",
+    "LineID": "022"
+  },
+  {
+    "LineCode": "1375",
+    "LineID": "022"
+  },
+  {
+    "LineCode": "750",
+    "LineID": "024"
+  },
+  {
+    "LineCode": "817",
+    "LineID": "025"
+  },
+  {
+    "LineCode": "818",
+    "LineID": "026"
+  },
+  {
+    "LineCode": "1669",
+    "LineID": "031"
+  },
+  {
+    "LineCode": "1113",
+    "LineID": "032"
+  },
+  {
+    "LineCode": "816",
+    "LineID": "035"
+  },
+  {
+    "LineCode": "804",
+    "LineID": "036"
+  },
+  {
+    "LineCode": "1219",
+    "LineID": "036"
+  },
+  {
+    "LineCode": "1220",
+    "LineID": "036"
+  },
+  {
+    "LineCode": "938",
+    "LineID": "040"
+  },
+  {
+    "LineCode": "831",
+    "LineID": "046"
+  },
+  {
+    "LineCode": "819",
+    "LineID": "049"
+  },
+  {
+    "LineCode": "1671",
+    "LineID": "051"
+  },
+  {
+    "LineCode": "1523",
+    "LineID": "051"
+  },
+  {
+    "LineCode": "1524",
+    "LineID": "051"
+  },
+  {
+    "LineCode": "1520",
+    "LineID": "052"
+  },
+  {
+    "LineCode": "1556",
+    "LineID": "054"
+  },
+  {
+    "LineCode": "824",
+    "LineID": "057"
+  },
+  {
+    "LineCode": "1376",
+    "LineID": "060"
+  },
+  {
+    "LineCode": "1760",
+    "LineID": "1"
+  },
+  {
+    "LineCode": "1077",
+    "LineID": "10"
+  },
+  {
+    "LineCode": "939",
+    "LineID": "101"
+  },
+  {
+    "LineCode": "1026",
+    "LineID": "106"
+  },
+  {
+    "LineCode": "1221",
+    "LineID": "106"
+  },
+  {
+    "LineCode": "1449",
+    "LineID": "109"
+  },
+  {
+    "LineCode": "1472",
+    "LineID": "109"
+  },
+  {
+    "LineCode": "1473",
+    "LineID": "109"
+  },
+  {
+    "LineCode": "1079",
+    "LineID": "11"
+  },
+  {
+    "LineCode": "1700",
+    "LineID": "112"
+  },
+  {
+    "LineCode": "1701",
+    "LineID": "112"
+  },
+  {
+    "LineCode": "1444",
+    "LineID": "115"
+  },
+  {
+    "LineCode": "1008",
+    "LineID": "115"
+  },
+  {
+    "LineCode": "929",
+    "LineID": "116"
+  },
+  {
+    "LineCode": "932",
+    "LineID": "117"
+  },
+  {
+    "LineCode": "1080",
+    "LineID": "12"
+  },
+  {
+    "LineCode": "940",
+    "LineID": "120"
+  },
+  {
+    "LineCode": "1660",
+    "LineID": "122"
+  },
+  {
+    "LineCode": "1539",
+    "LineID": "122"
+  },
+  {
+    "LineCode": "1534",
+    "LineID": "122Θ"
+  },
+  {
+    "LineCode": "1535",
+    "LineID": "122Θ"
+  },
+  {
+    "LineCode": "1728",
+    "LineID": "122Θ"
+  },
+  {
+    "LineCode": "1516",
+    "LineID": "123"
+  },
+  {
+    "LineCode": "1124",
+    "LineID": "123"
+  },
+  {
+    "LineCode": "1486",
+    "LineID": "124"
+  },
+  {
+    "LineCode": "1027",
+    "LineID": "126"
+  },
+  {
+    "LineCode": "927",
+    "LineID": "128"
+  },
+  {
+    "LineCode": "1582",
+    "LineID": "128"
+  },
+  {
+    "LineCode": "1583",
+    "LineID": "128"
+  },
+  {
+    "LineCode": "851",
+    "LineID": "130"
+  },
+  {
+    "LineCode": "1175",
+    "LineID": "131"
+  },
+  {
+    "LineCode": "1584",
+    "LineID": "131"
+  },
+  {
+    "LineCode": "1031",
+    "LineID": "136"
+  },
+  {
+    "LineCode": "1030",
+    "LineID": "137"
+  },
+  {
+    "LineCode": "1078",
+    "LineID": "14 "
+  },
+  {
+    "LineCode": "937",
+    "LineID": "140"
+  },
+  {
+    "LineCode": "1032",
+    "LineID": "141"
+  },
+  {
+    "LineCode": "1697",
+    "LineID": "141"
+  },
+  {
+    "LineCode": "1698",
+    "LineID": "141"
+  },
+  {
+    "LineCode": "942",
+    "LineID": "142"
+  },
+  {
+    "LineCode": "1074",
+    "LineID": "15"
+  },
+  {
+    "LineCode": "1275",
+    "LineID": "15"
+  },
+  {
+    "LineCode": "1588",
+    "LineID": "15"
+  },
+  {
+    "LineCode": "1488",
+    "LineID": "154"
+  },
+  {
+    "LineCode": "1076",
+    "LineID": "16"
+  },
+  {
+    "LineCode": "944",
+    "LineID": "162"
+  },
+  {
+    "LineCode": "924",
+    "LineID": "164"
+  },
+  {
+    "LineCode": "1589",
+    "LineID": "164"
+  },
+  {
+    "LineCode": "1590",
+    "LineID": "164"
+  },
+  {
+    "LineCode": "1591",
+    "LineID": "164"
+  },
+  {
+    "LineCode": "1086",
+    "LineID": "17"
+  },
+  {
+    "LineCode": "1489",
+    "LineID": "171"
+  },
+  {
+    "LineCode": "1537",
+    "LineID": "171"
+  },
+  {
+    "LineCode": "1538",
+    "LineID": "171"
+  },
+  {
+    "LineCode": "1754",
+    "LineID": "171"
+  },
+  {
+    "LineCode": "1085",
+    "LineID": "18"
+  },
+  {
+    "LineCode": "1084",
+    "LineID": "19"
+  },
+  {
+    "LineCode": "1381",
+    "LineID": "19Β"
+  },
+  {
+    "LineCode": "1070",
+    "LineID": "2"
+  },
+  {
+    "LineCode": "1083",
+    "LineID": "20"
+  },
+  {
+    "LineCode": "1176",
+    "LineID": "201"
+  },
+  {
+    "LineCode": "1592",
+    "LineID": "201"
+  },
+  {
+    "LineCode": "1598",
+    "LineID": "201"
+  },
+  {
+    "LineCode": "1699",
+    "LineID": "203"
+  },
+  {
+    "LineCode": "926",
+    "LineID": "203"
+  },
+  {
+    "LineCode": "946",
+    "LineID": "204"
+  },
+  {
+    "LineCode": "1593",
+    "LineID": "204"
+  },
+  {
+    "LineCode": "1594",
+    "LineID": "204Β"
+  },
+  {
+    "LineCode": "1178",
+    "LineID": "204Β"
+  },
+  {
+    "LineCode": "1729",
+    "LineID": "205"
+  },
+  {
+    "LineCode": "1730",
+    "LineID": "205"
+  },
+  {
+    "LineCode": "1731",
+    "LineID": "205"
+  },
+  {
+    "LineCode": "1732",
+    "LineID": "205"
+  },
+  {
+    "LineCode": "1595",
+    "LineID": "206"
+  },
+  {
+    "LineCode": "1172",
+    "LineID": "206"
+  },
+  {
+    "LineCode": "1720",
+    "LineID": "209"
+  },
+  {
+    "LineCode": "1082",
+    "LineID": "21"
+  },
+  {
+    "LineCode": "1721",
+    "LineID": "211"
+  },
+  {
+    "LineCode": "948",
+    "LineID": "212"
+  },
+  {
+    "LineCode": "1363",
+    "LineID": "214"
+  },
+  {
+    "LineCode": "1033",
+    "LineID": "217"
+  },
+  {
+    "LineCode": "1035",
+    "LineID": "218"
+  },
+  {
+    "LineCode": "1036",
+    "LineID": "219"
+  },
+  {
+    "LineCode": "949",
+    "LineID": "220"
+  },
+  {
+    "LineCode": "1004",
+    "LineID": "221"
+  },
+  {
+    "LineCode": "1562",
+    "LineID": "221"
+  },
+  {
+    "LineCode": "799",
+    "LineID": "224"
+  },
+  {
+    "LineCode": "847",
+    "LineID": "227"
+  },
+  {
+    "LineCode": "1034",
+    "LineID": "229"
+  },
+  {
+    "LineCode": "975",
+    "LineID": "230"
+  },
+  {
+    "LineCode": "950",
+    "LineID": "235"
+  },
+  {
+    "LineCode": "1173",
+    "LineID": "237"
+  },
+  {
+    "LineCode": "1597",
+    "LineID": "237"
+  },
+  {
+    "LineCode": "1081",
+    "LineID": "24"
+  },
+  {
+    "LineCode": "951",
+    "LineID": "242"
+  },
+  {
+    "LineCode": "1158",
+    "LineID": "25"
+  },
+  {
+    "LineCode": "1605",
+    "LineID": "25"
+  },
+  {
+    "LineCode": "1369",
+    "LineID": "250"
+  },
+  {
+    "LineCode": "1469",
+    "LineID": "250"
+  },
+  {
+    "LineCode": "952",
+    "LineID": "250"
+  },
+  {
+    "LineCode": "1068",
+    "LineID": "3"
+  },
+  {
+    "LineCode": "885",
+    "LineID": "300"
+  },
+  {
+    "LineCode": "1599",
+    "LineID": "300"
+  },
+  {
+    "LineCode": "1766",
+    "LineID": "301"
+  },
+  {
+    "LineCode": "1162",
+    "LineID": "301"
+  },
+  {
+    "LineCode": "1415",
+    "LineID": "301"
+  },
+  {
+    "LineCode": "1165",
+    "LineID": "301Β"
+  },
+  {
+    "LineCode": "1409",
+    "LineID": "302"
+  },
+  {
+    "LineCode": "1039",
+    "LineID": "302"
+  },
+  {
+    "LineCode": "953",
+    "LineID": "304"
+  },
+  {
+    "LineCode": "954",
+    "LineID": "305"
+  },
+  {
+    "LineCode": "1042",
+    "LineID": "306"
+  },
+  {
+    "LineCode": "1410",
+    "LineID": "306"
+  },
+  {
+    "LineCode": "1411",
+    "LineID": "306"
+  },
+  {
+    "LineCode": "1041",
+    "LineID": "307"
+  },
+  {
+    "LineCode": "955",
+    "LineID": "308"
+  },
+  {
+    "LineCode": "1525",
+    "LineID": "308"
+  },
+  {
+    "LineCode": "1518",
+    "LineID": "309"
+  },
+  {
+    "LineCode": "1519",
+    "LineID": "309"
+  },
+  {
+    "LineCode": "1006",
+    "LineID": "309"
+  },
+  {
+    "LineCode": "1762",
+    "LineID": "309Β"
+  },
+  {
+    "LineCode": "1763",
+    "LineID": "309Β"
+  },
+  {
+    "LineCode": "1724",
+    "LineID": "310"
+  },
+  {
+    "LineCode": "1688",
+    "LineID": "310"
+  },
+  {
+    "LineCode": "1689",
+    "LineID": "310"
+  },
+  {
+    "LineCode": "1674",
+    "LineID": "310"
+  },
+  {
+    "LineCode": "1681",
+    "LineID": "310"
+  },
+  {
+    "LineCode": "1682",
+    "LineID": "310"
+  },
+  {
+    "LineCode": "1751",
+    "LineID": "311"
+  },
+  {
+    "LineCode": "1755",
+    "LineID": "311"
+  },
+  {
+    "LineCode": "1679",
+    "LineID": "314"
+  },
+  {
+    "LineCode": "1690",
+    "LineID": "314"
+  },
+  {
+    "LineCode": "1691",
+    "LineID": "314"
+  },
+  {
+    "LineCode": "1646",
+    "LineID": "314"
+  },
+  {
+    "LineCode": "1424",
+    "LineID": "314"
+  },
+  {
+    "LineCode": "1271",
+    "LineID": "314"
+  },
+  {
+    "LineCode": "1272",
+    "LineID": "314"
+  },
+  {
+    "LineCode": "1005",
+    "LineID": "316"
+  },
+  {
+    "LineCode": "1047",
+    "LineID": "319"
+  },
+  {
+    "LineCode": "1425",
+    "LineID": "319"
+  },
+  {
+    "LineCode": "1426",
+    "LineID": "319"
+  },
+  {
+    "LineCode": "1503",
+    "LineID": "319"
+  },
+  {
+    "LineCode": "1768",
+    "LineID": "319"
+  },
+  {
+    "LineCode": "1045",
+    "LineID": "323"
+  },
+  {
+    "LineCode": "1129",
+    "LineID": "324"
+  },
+  {
+    "LineCode": "1223",
+    "LineID": "326"
+  },
+  {
+    "LineCode": "1043",
+    "LineID": "330"
+  },
+  {
+    "LineCode": "1517",
+    "LineID": "330"
+  },
+  {
+    "LineCode": "1071",
+    "LineID": "4"
+  },
+  {
+    "LineCode": "1693",
+    "LineID": "400"
+  },
+  {
+    "LineCode": "1050",
+    "LineID": "402"
+  },
+  {
+    "LineCode": "802",
+    "LineID": "405"
+  },
+  {
+    "LineCode": "1413",
+    "LineID": "405"
+  },
+  {
+    "LineCode": "1414",
+    "LineID": "405"
+  },
+  {
+    "LineCode": "1326",
+    "LineID": "406"
+  },
+  {
+    "LineCode": "1327",
+    "LineID": "407"
+  },
+  {
+    "LineCode": "1357",
+    "LineID": "409"
+  },
+  {
+    "LineCode": "1670",
+    "LineID": "409"
+  },
+  {
+    "LineCode": "1379",
+    "LineID": "410"
+  },
+  {
+    "LineCode": "1380",
+    "LineID": "410"
+  },
+  {
+    "LineCode": "1370",
+    "LineID": "410"
+  },
+  {
+    "LineCode": "1190",
+    "LineID": "410"
+  },
+  {
+    "LineCode": "846",
+    "LineID": "410"
+  },
+  {
+    "LineCode": "1053",
+    "LineID": "411"
+  },
+  {
+    "LineCode": "1567",
+    "LineID": "411"
+  },
+  {
+    "LineCode": "1576",
+    "LineID": "411"
+  },
+  {
+    "LineCode": "1602",
+    "LineID": "416"
+  },
+  {
+    "LineCode": "1603",
+    "LineID": "416"
+  },
+  {
+    "LineCode": "1604",
+    "LineID": "416"
+  },
+  {
+    "LineCode": "1236",
+    "LineID": "416"
+  },
+  {
+    "LineCode": "1237",
+    "LineID": "418"
+  },
+  {
+    "LineCode": "1164",
+    "LineID": "420"
+  },
+  {
+    "LineCode": "967",
+    "LineID": "421"
+  },
+  {
+    "LineCode": "1188",
+    "LineID": "444"
+  },
+  {
+    "LineCode": "1056",
+    "LineID": "444"
+  },
+  {
+    "LineCode": "1055",
+    "LineID": "446"
+  },
+  {
+    "LineCode": "976",
+    "LineID": "447"
+  },
+  {
+    "LineCode": "1059",
+    "LineID": "450"
+  },
+  {
+    "LineCode": "1060",
+    "LineID": "451"
+  },
+  {
+    "LineCode": "1427",
+    "LineID": "451"
+  },
+  {
+    "LineCode": "1429",
+    "LineID": "451"
+  },
+  {
+    "LineCode": "1061",
+    "LineID": "460"
+  },
+  {
+    "LineCode": "1062",
+    "LineID": "461"
+  },
+  {
+    "LineCode": "1431",
+    "LineID": "461"
+  },
+  {
+    "LineCode": "1432",
+    "LineID": "461"
+  },
+  {
+    "LineCode": "1072",
+    "LineID": "5"
+  },
+  {
+    "LineCode": "877",
+    "LineID": "500"
+  },
+  {
+    "LineCode": "977",
+    "LineID": "501"
+  },
+  {
+    "LineCode": "913",
+    "LineID": "503"
+  },
+  {
+    "LineCode": "1586",
+    "LineID": "504"
+  },
+  {
+    "LineCode": "914",
+    "LineID": "507"
+  },
+  {
+    "LineCode": "1187",
+    "LineID": "509"
+  },
+  {
+    "LineCode": "1205",
+    "LineID": "509"
+  },
+  { 
+    "LineCode": "1212",
+    "LineID": "509"
+  },
+  {
+    "LineCode": "1685",
+    "LineID": "509Β"
+  },
+  {
+    "LineCode": "998",
+    "LineID": "522"
+  },
+  {
+    "LineCode": "997",
+    "LineID": "523"
+  },
+  {
+    "LineCode": "1001",
+    "LineID": "524"
+  },
+  {
+    "LineCode": "1000",
+    "LineID": "526"
+  },
+  {
+    "LineCode": "978",
+    "LineID": "527"
+  },
+  {
+    "LineCode": "999",
+    "LineID": "530"
+  },
+  {
+    "LineCode": "917",
+    "LineID": "535"
+  },
+  {
+    "LineCode": "1260",
+    "LineID": "535Α"
+  },
+  {
+    "LineCode": "916",
+    "LineID": "536"
+  },
+  {
+    "LineCode": "904",
+    "LineID": "537"
+  },
+  {
+    "LineCode": "1480",
+    "LineID": "537"
+  },
+  {
+    "LineCode": "979",
+    "LineID": "541"
+  },
+  {
+    "LineCode": "1623",
+    "LineID": "543"
+  },
+  {
+    "LineCode": "1624",
+    "LineID": "543Α"
+  },
+  {
+    "LineCode": "959",
+    "LineID": "550"
+  },
+  {
+    "LineCode": "836",
+    "LineID": "560"
+  },
+  {
+    "LineCode": "1073",
+    "LineID": "6"
+  },
+  {
+    "LineCode": "981",
+    "LineID": "602"
+  },
+  {
+    "LineCode": "1571",
+    "LineID": "602"
+  },
+  {
+    "LineCode": "1572",
+    "LineID": "602"
+  },
+  {
+    "LineCode": "983",
+    "LineID": "604"
+  },
+  {
+    "LineCode": "822",
+    "LineID": "605"
+  },
+  {
+    "LineCode": "960",
+    "LineID": "608"
+  },
+  {
+    "LineCode": "1389",
+    "LineID": "608"
+  },
+  {
+    "LineCode": "1568",
+    "LineID": "608"
+  },
+  {
+    "LineCode": "1558",
+    "LineID": "608"
+  },
+  {
+    "LineCode": "1638",
+    "LineID": "610"
+  },
+  {
+    "LineCode": "1639",
+    "LineID": "610"
+  },
+  {
+    "LineCode": "985",
+    "LineID": "610"
+  },
+  {
+    "LineCode": "1063",
+    "LineID": "619"
+  },
+  {
+    "LineCode": "935",
+    "LineID": "622"
+  },
+  {
+    "LineCode": "984",
+    "LineID": "640"
+  },
+  {
+    "LineCode": "982",
+    "LineID": "642"
+  },
+  {
+    "LineCode": "1608",
+    "LineID": "642"
+  },
+  {
+    "LineCode": "1640",
+    "LineID": "651"
+  },
+  {
+    "LineCode": "1057",
+    "LineID": "651"
+  },
+  {
+    "LineCode": "1007",
+    "LineID": "653"
+  },
+  {
+    "LineCode": "1613",
+    "LineID": "653"
+  },
+  {
+    "LineCode": "1244",
+    "LineID": "700"
+  },
+  {
+    "LineCode": "987",
+    "LineID": "701"
+  },
+  {
+    "LineCode": "1022",
+    "LineID": "702"
+  },
+  {
+    "LineCode": "1435",
+    "LineID": "703"
+  },
+  {
+    "LineCode": "1765",
+    "LineID": "703"
+  },
+  {
+    "LineCode": "823",
+    "LineID": "704"
+  },
+  {
+    "LineCode": "986",
+    "LineID": "705"
+  },
+  {
+    "LineCode": "1247",
+    "LineID": "706"
+  },
+  {
+    "LineCode": "1712",
+    "LineID": "706"
+  },
+  {
+    "LineCode": "1713",
+    "LineID": "706"
+  },
+  {
+    "LineCode": "1131",
+    "LineID": "709"
+  },
+  {
+    "LineCode": "1384",
+    "LineID": "711"
+  },
+  {
+    "LineCode": "1719",
+    "LineID": "712"
+  },
+  {
+    "LineCode": "1707",
+    "LineID": "712"
+  },
+  {
+    "LineCode": "837",
+    "LineID": "719"
+  },
+  {
+    "LineCode": "1373",
+    "LineID": "720"
+  },
+  {
+    "LineCode": "918",
+    "LineID": "721"
+  },
+  {
+    "LineCode": "867",
+    "LineID": "723"
+  },
+  {
+    "LineCode": "1064",
+    "LineID": "724"
+  },
+  {
+    "LineCode": "1133",
+    "LineID": "725"
+  },
+  {
+    "LineCode": "1436",
+    "LineID": "725"
+  },
+  {
+    "LineCode": "1134",
+    "LineID": "726"
+  },
+  {
+    "LineCode": "1147",
+    "LineID": "727"
+  },
+  {
+    "LineCode": "1378",
+    "LineID": "727"
+  },
+  {
+    "LineCode": "1513",
+    "LineID": "727"
+  },
+  {
+    "LineCode": "1505",
+    "LineID": "728"
+  },
+  {
+    "LineCode": "1510",
+    "LineID": "728"
+  },
+  {
+    "LineCode": "1438",
+    "LineID": "728"
+  },
+  {
+    "LineCode": "905",
+    "LineID": "728"
+  },
+  {
+    "LineCode": "989",
+    "LineID": "730"
+  },
+  {
+    "LineCode": "1615",
+    "LineID": "730"
+  },
+  {
+    "LineCode": "845",
+    "LineID": "731"
+  },
+  {
+    "LineCode": "1546",
+    "LineID": "732"
+  },
+  {
+    "LineCode": "907",
+    "LineID": "733"
+  },
+  {
+    "LineCode": "1560",
+    "LineID": "734"
+  },
+  {
+    "LineCode": "1417",
+    "LineID": "735"
+  },
+  {
+    "LineCode": "1324",
+    "LineID": "740"
+  },
+  {
+    "LineCode": "1325",
+    "LineID": "740"
+  },
+  {
+    "LineCode": "1065",
+    "LineID": "740"
+  },
+  {
+    "LineCode": "990",
+    "LineID": "747"
+  },
+  {
+    "LineCode": "1621",
+    "LineID": "747"
+  },
+  {
+    "LineCode": "1662",
+    "LineID": "747"
+  },
+  {
+    "LineCode": "1764",
+    "LineID": "748"
+  },
+  {
+    "LineCode": "1259",
+    "LineID": "749"
+  },
+  {
+    "LineCode": "1382",
+    "LineID": "750"
+  },
+  {
+    "LineCode": "886",
+    "LineID": "750"
+  },
+  {
+    "LineCode": "909",
+    "LineID": "752"
+  },
+  {
+    "LineCode": "1484",
+    "LineID": "752"
+  },
+  {
+    "LineCode": "1144",
+    "LineID": "755"
+  },
+  {
+    "LineCode": "1550",
+    "LineID": "755Β"
+  },
+  {
+    "LineCode": "1723",
+    "LineID": "790"
+  },
+  {
+    "LineCode": "1397",
+    "LineID": "800"
+  },
+  {
+    "LineCode": "1114",
+    "LineID": "801"
+  },
+  {
+    "LineCode": "1354",
+    "LineID": "803"
+  },
+  {
+    "LineCode": "1476",
+    "LineID": "805"
+  },
+  {
+    "LineCode": "995",
+    "LineID": "805"
+  },
+  {
+    "LineCode": "1401",
+    "LineID": "806"
+  },
+  {
+    "LineCode": "1616",
+    "LineID": "806"
+  },
+  {
+    "LineCode": "861",
+    "LineID": "807"
+  },
+  {
+    "LineCode": "1402",
+    "LineID": "809"
+  },
+  {
+    "LineCode": "1620",
+    "LineID": "809"
+  },
+  {
+    "LineCode": "1650",
+    "LineID": "810"
+  },
+  {
+    "LineCode": "1654",
+    "LineID": "810"
+  },
+  {
+    "LineCode": "1627",
+    "LineID": "811"
+  },
+  {
+    "LineCode": "1453",
+    "LineID": "811"
+  },
+  {
+    "LineCode": "862",
+    "LineID": "811"
+  },
+  {
+    "LineCode": "808",
+    "LineID": "813"
+  },
+  {
+    "LineCode": "1652",
+    "LineID": "814"
+  },
+  {
+    "LineCode": "934",
+    "LineID": "815"
+  },
+  {
+    "LineCode": "1037",
+    "LineID": "816"
+  },
+  {
+    "LineCode": "812",
+    "LineID": "817"
+  },
+  {
+    "LineCode": "1010",
+    "LineID": "818"
+  },
+  {
+    "LineCode": "1628",
+    "LineID": "818"
+  },
+  {
+    "LineCode": "890",
+    "LineID": "819"
+  },
+  {
+    "LineCode": "1399",
+    "LineID": "820"
+  },
+  {
+    "LineCode": "899",
+    "LineID": "821"
+  },
+  {
+    "LineCode": "1209",
+    "LineID": "822"
+  },
+  {
+    "LineCode": "1210",
+    "LineID": "822"
+  },
+  {
+    "LineCode": "1211",
+    "LineID": "822"
+  },
+  {
+    "LineCode": "1067",
+    "LineID": "822"
+  },
+  {
+    "LineCode": "1066",
+    "LineID": "823"
+  },
+  {
+    "LineCode": "1629",
+    "LineID": "823"
+  },
+  {
+    "LineCode": "1631",
+    "LineID": "824"
+  },
+  {
+    "LineCode": "878",
+    "LineID": "824"
+  },
+  {
+    "LineCode": "857",
+    "LineID": "825"
+  },
+  {
+    "LineCode": "1406",
+    "LineID": "826"
+  },
+  {
+    "LineCode": "1632",
+    "LineID": "826"
+  },
+  {
+    "LineCode": "1633",
+    "LineID": "826"
+  },
+  {
+    "LineCode": "1715",
+    "LineID": "827"
+  },
+  {
+    "LineCode": "1400",
+    "LineID": "828"
+  },
+  {
+    "LineCode": "1661",
+    "LineID": "829"
+  },
+  {
+    "LineCode": "1636",
+    "LineID": "829"
+  },
+  {
+    "LineCode": "1643",
+    "LineID": "829"
+  },
+  {
+    "LineCode": "1648",
+    "LineID": "830"
+  },
+  {
+    "LineCode": "1655",
+    "LineID": "830"
+  },
+  {
+    "LineCode": "1656",
+    "LineID": "830"
+  },
+  {
+    "LineCode": "1228",
+    "LineID": "831"
+  },
+  {
+    "LineCode": "874",
+    "LineID": "831"
+  },
+  {
+    "LineCode": "1137",
+    "LineID": "832"
+  },
+  {
+    "LineCode": "1197",
+    "LineID": "833"
+  },
+  {
+    "LineCode": "1758",
+    "LineID": "836"
+  },
+  {
+    "LineCode": "1611",
+    "LineID": "837"
+  },
+  {
+    "LineCode": "1404",
+    "LineID": "837"
+  },
+  {
+    "LineCode": "1716",
+    "LineID": "838"
+  },
+  {
+    "LineCode": "1396",
+    "LineID": "841"
+  },
+  {
+    "LineCode": "1443",
+    "LineID": "841"
+  },
+  {
+    "LineCode": "1440",
+    "LineID": "841"
+  },
+  {
+    "LineCode": "1442",
+    "LineID": "842"
+  },
+  {
+    "LineCode": "1395",
+    "LineID": "842"
+  },
+  {
+    "LineCode": "969",
+    "LineID": "843"
+  },
+  {
+    "LineCode": "872",
+    "LineID": "845"
+  },
+  {
+    "LineCode": "1657",
+    "LineID": "846"
+  },
+  {
+    "LineCode": "1649",
+    "LineID": "846"
+  },
+  {
+    "LineCode": "1651",
+    "LineID": "848"
+  },
+  {
+    "LineCode": "875",
+    "LineID": "852"
+  },
+  {
+    "LineCode": "827",
+    "LineID": "855"
+  },
+  {
+    "LineCode": "1477",
+    "LineID": "855"
+  },
+  {
+    "LineCode": "879",
+    "LineID": "856"
+  },
+  {
+    "LineCode": "1013",
+    "LineID": "859"
+  },
+  {
+    "LineCode": "1761",
+    "LineID": "860"
+  },
+  {
+    "LineCode": "820",
+    "LineID": "861"
+  },
+  {
+    "LineCode": "1617",
+    "LineID": "861Β"
+  },
+  {
+    "LineCode": "996",
+    "LineID": "862"
+  },
+  {
+    "LineCode": "810",
+    "LineID": "863"
+  },
+  {
+    "LineCode": "814",
+    "LineID": "864"
+  },
+  {
+    "LineCode": "1270",
+    "LineID": "865"
+  },
+  {
+    "LineCode": "1367",
+    "LineID": "866"
+  },
+  {
+    "LineCode": "1498",
+    "LineID": "866"
+  },
+  {
+    "LineCode": "1499",
+    "LineID": "866"
+  },
+  {
+    "LineCode": "1504",
+    "LineID": "866"
+  },
+  {
+    "LineCode": "1668",
+    "LineID": "868"
+  },
+  {
+    "LineCode": "854",
+    "LineID": "871"
+  },
+  {
+    "LineCode": "1117",
+    "LineID": "871Τ"
+  },
+  {
+    "LineCode": "1544",
+    "LineID": "871Τ"
+  },
+  {
+    "LineCode": "1495",
+    "LineID": "876"
+  },
+  {
+    "LineCode": "1479",
+    "LineID": "876"
+  },
+  {
+    "LineCode": "1481",
+    "LineID": "876"
+  },
+  {
+    "LineCode": "1483",
+    "LineID": "876"
+  },
+  {
+    "LineCode": "991",
+    "LineID": "876"
+  },
+  {
+    "LineCode": "911",
+    "LineID": "878"
+  },
+  {
+    "LineCode": "1445",
+    "LineID": "878"
+  },
+  {
+    "LineCode": "912",
+    "LineID": "879"
+  },
+  {
+    "LineCode": "813",
+    "LineID": "881"
+  },
+  {
+    "LineCode": "1491",
+    "LineID": "881"
+  },
+  {
+    "LineCode": "1262",
+    "LineID": "890"
+  },
+  {
+    "LineCode": "1183",
+    "LineID": "891"
+  },
+  {
+    "LineCode": "844",
+    "LineID": "892"
+  },
+  {
+    "LineCode": "1015",
+    "LineID": "904"
+  },
+  {
+    "LineCode": "882",
+    "LineID": "906"
+  },
+  {
+    "LineCode": "1641",
+    "LineID": "909"
+  },
+  {
+    "LineCode": "1642",
+    "LineID": "909"
+  },
+  {
+    "LineCode": "1653",
+    "LineID": "909"
+  },
+  {
+    "LineCode": "1614",
+    "LineID": "910"
+  },
+  {
+    "LineCode": "1612",
+    "LineID": "910"
+  },
+  {
+    "LineCode": "961",
+    "LineID": "910"
+  },
+  {
+    "LineCode": "1017",
+    "LineID": "911"
+  },
+  {
+    "LineCode": "1471",
+    "LineID": "911Α"
+  },
+  {
+    "LineCode": "883",
+    "LineID": "914"
+  },
+  {
+    "LineCode": "1634",
+    "LineID": "914"
+  },
+  {
+    "LineCode": "1635",
+    "LineID": "915"
+  },
+  {
+    "LineCode": "1018",
+    "LineID": "915"
+  },
+  {
+    "LineCode": "962",
+    "LineID": "Α1"
+  },
+  {
+    "LineCode": "1566",
+    "LineID": "Α1"
+  },
+  {
+    "LineCode": "1020",
+    "LineID": "Α10"
+  },
+  {
+    "LineCode": "1446",
+    "LineID": "Α10"
+  },
+  {
+    "LineCode": "1447",
+    "LineID": "Α10"
+  },
+  {
+    "LineCode": "1739",
+    "LineID": "Α11"
+  },
+  {
+    "LineCode": "866",
+    "LineID": "Α13"
+  },
+  {
+    "LineCode": "840",
+    "LineID": "Α15"
+  },
+  {
+    "LineCode": "1421",
+    "LineID": "Α2"
+  },
+  {
+    "LineCode": "1541",
+    "LineID": "Α2"
+  },
+  {
+    "LineCode": "1542",
+    "LineID": "Α2"
+  },
+  {
+    "LineCode": "1422",
+    "LineID": "Α3"
+  },
+  {
+    "LineCode": "1058",
+    "LineID": "Α5"
+  },
+  {
+    "LineCode": "965",
+    "LineID": "Α7"
+  },
+  {
+    "LineCode": "1663",
+    "LineID": "Α7"
+  },
+  {
+    "LineCode": "1665",
+    "LineID": "Α7"
+  },
+  {
+    "LineCode": "833",
+    "LineID": "Α8"
+  },
+  {
+    "LineCode": "1184",
+    "LineID": "Α8"
+  },
+  {
+    "LineCode": "871",
+    "LineID": "Β1"
+  },
+  {
+    "LineCode": "1021",
+    "LineID": "Β10"
+  },
+  {
+    "LineCode": "1740",
+    "LineID": "Β11"
+  },
+  {
+    "LineCode": "1448",
+    "LineID": "Β12"
+  },
+  {
+    "LineCode": "1386",
+    "LineID": "Β12"
+  },
+  {
+    "LineCode": "903",
+    "LineID": "Β15"
+  },
+  {
+    "LineCode": "1450",
+    "LineID": "Β2"
+  },
+  {
+    "LineCode": "1564",
+    "LineID": "Β2"
+  },
+  {
+    "LineCode": "1565",
+    "LineID": "Β2"
+  },
+  {
+    "LineCode": "1024",
+    "LineID": "Β5"
+  },
+  {
+    "LineCode": "1023",
+    "LineID": "Β9"
+  },
+  {
+    "LineCode": "832",
+    "LineID": "Γ12"
+  },
+  {
+    "LineCode": "1383",
+    "LineID": "Ε14"
+  },
+  {
+    "LineCode": "1203",
+    "LineID": "Ε90"
+  },
+  {
+    "LineCode": "993",
+    "LineID": "Χ14"
+  },
+  {
+    "LineCode": "1222",
+    "LineID": "Χ80"
+  },
+  {
+    "LineCode": "1521",
+    "LineID": "Χ93"
+  },
+  {
+    "LineCode": "1025",
+    "LineID": "Χ95"
+  },
+  {
+    "LineCode": "892",
+    "LineID": "Χ96"
+  },
+  {
+    "LineCode": "1153",
+    "LineID": "Χ96"
+  },
+  {
+    "LineCode": "1552",
+    "LineID": "Χ97"
+  },
+  {
+    "LineCode": "1553",
+    "LineID": "Χ97"
+  },
+  {
+    "LineCode": "1547",
+    "LineID": "Χ97"
+  },
+  {
+    "LineCode": "1549",
+    "LineID": "Χ97"
+  }
+]

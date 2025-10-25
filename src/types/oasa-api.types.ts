@@ -176,8 +176,7 @@ export interface ProcessedStopArrival {
 export interface ProcessedStopArrivalWithLine extends ProcessedStopArrival {
   lineName: string;
   lineDescription: string;
-  startingPoint: string;
-  endPoint: string;
+  route: string;
 }
 
 /**

@@ -1,0 +1,83 @@
+http://telematics.oasa.gr/api/?act=getRouteName&p1=4706
+[
+    {
+        "route_descr":"\u039a\u03a1\u03a5\u039f\u039d\u0395\u03a1\u0399 - \u0391\u0393. \u03a3\u03a4\u0395\u03a6\u0391\u039d\u039f\u03a3 - \u0396\u0397\u03a1\u0399\u039d\u0395\u0399\u039f",
+        "route_departure_eng":"KRYONERI - AG.STEFANOS - ZIRINEIO"
+        }
+]
+
+
+http://telematics.oasa.gr/api/?act=webGetLine
+
+[
+{
+"LineCode":"815",
+"LineID":"021",
+"LineDescr":"\u03a0\u039b\u0391\u03a4\u0395\u0399\u0391 \u039a\u0391\u039d\u0399\u0393\u0393\u039f\u03a3 - \u0393\u039a\u03a5\u0396H",
+"LineDescrEng":"PLATEIA KANIGKOS - GKIZI"
+},
+....
+]
+
+http://telematics.oasa.gr/api/?act=getRoutesForLine&p1=linecode
+
+Response
+[
+{
+"route_code":"2045",
+"route_id":"01",
+"route_descr":"\u03a0\u0395\u0399\u03a1\u0391\u0399\u0391\u03a3 - \u0392\u039f\u03a5\u039b\u0391",
+"route_active":"1",
+"route_descr_eng":"PEIRAIAS - VOULA"
+},
+{
+"route_code":"2046",
+"route_id":"02",
+"route_descr":"\u0392\u039f\u03a5\u039b\u0391 - \u03a0\u0395\u0399\u03a1\u0391\u0399\u0391\u03a3",
+"route_active":"1",
+"route_descr_eng":"VOULA - PEIRAIAS"
+}
+]
+
+http://telematics.oasa.gr/api/?act=webGetRoutes&p1=linecode
+
+Response
+[
+{
+"RouteCode":"2045",
+"LineCode":"962",
+"RouteDescr":"\u03a0\u0395\u0399\u03a1\u0391\u0399\u0391\u03a3 - \u0392\u039f\u03a5\u039b\u0391",
+"RouteDescrEng":"PEIRAIAS - VOULA",
+"RouteType":"1",
+"RouteDistance":"22385.44"
+},
+{
+"RouteCode":"2046",
+"LineCode":"962",
+"RouteDescr":"\u0392\u039f\u03a5\u039b\u0391 - \u03a0\u0395\u0399\u03a1\u0391\u0399\u0391\u03a3",
+"RouteDescrEng":"VOULA - PEIRAIAS",
+"RouteType":"2",
+"RouteDistance":"22644.61"
+}
+
+
+http://telematics.oasa.gr/api/?act=webGetStops&p1=routecode
+
+[
+{
+"StopCode":"10183",
+"StopID":"25",
+"StopDescr":"\u03a0\u0395\u0399\u03a1\u0391\u0399\u0391\u03a3",
+"StopDescrEng":"PEIRAIAS",
+"StopStreet":null,
+"StopStreetEng":null,
+"StopHeading":"93",
+"StopLat":"37.938246",
+"StopLng":"23.6320605",
+"RouteStopOrder":"1",
+"StopType":"0",
+"StopAmea":"0"
+},
+....
+]
+

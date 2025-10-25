@@ -19,6 +19,33 @@ import type {
   EnhancedLineInfo
 } from '../types/oasa-api.types';
 
+// Import the mapping data
+import routeMapping from '../data/oasa_lines_with_routecodes.json';
+
+// ============================================================================
+// TEST FUNCTIONS (for debugging)
+// ============================================================================
+
+/**
+ * Test function to verify mapping works for route code 4706
+ */
+export async function testRouteMapping() {
+  console.log('🧪 Testing route mapping for 4706...');
+  const result = await getLineInfoFromRouteCode('4706');
+  console.log('🧪 Test result:', result);
+  
+  if (result) {
+    console.log('✅ SUCCESS: Route 4706 mapped to Line', result.lineId);
+  } else {
+    console.log('❌ FAILED: Route 4706 not found');
+  }
+  
+  return result;
+}
+
+// Make it available globally for browser console testing
+(window as any).testRouteMapping = testRouteMapping;
+
 // ============================================================================
 // BASIC API FUNCTIONS
 // ============================================================================
@@ -76,6 +103,49 @@ export async function getStopArrivals(stopCode: string): Promise<ProcessedStopAr
   );
 
   return arrivalsWithDestinations;
+}
+
+/**
+ * Get arriving buses for a specific stop with proper line names from webGetLines
+ */
+export async function getStopArrivalsWithProperLineNames(stopCode: string): Promise<ProcessedStopArrivalWithLine[]> {
+  console.log(`🚌 Getting arrivals for stop ${stopCode} with proper line names...`);
+  
+  const arrivals = await makeApiCall<StopArrival[]>('getStopArrivals', { stopCode });
+  
+  if (!arrivals) {
+    console.log(`❌ No arrivals found for stop ${stopCode}`);
+    return [];
+  }
+  
+  console.log(`📋 Found ${arrivals.length} arrivals for stop ${stopCode}:`, arrivals.map(a => a.route_code));
+  
+  // Get line info and destinations for all route codes
+  const arrivalsWithLineInfo = await Promise.all(
+    arrivals.map(async (arrival) => {
+      console.log(`🔄 Processing arrival with route_code: ${arrival.route_code}`);
+      
+      const [lineInfo, destination] = await Promise.all([
+        getLineInfoFromRouteCode(arrival.route_code),
+        getRouteDestination(arrival.route_code)
+      ]);
+      
+      const result = {
+        routeCode: arrival.route_code,
+        destination: destination || 'Άγνωστος προορισμός',
+        minutesUntilArrival: parseInt(arrival.btime2) || 0,
+        lineName: lineInfo ? `${lineInfo.lineId} - ${lineInfo.description}` : arrival.route_code,
+        lineDescription: lineInfo?.description || 'Άγνωστη γραμμή',
+        route: lineInfo?.lineId || arrival.route_code
+      };
+      
+      console.log(`📝 Processed arrival:`, result);
+      return result;
+    })
+  );
+
+  console.log(`✅ Returning ${arrivalsWithLineInfo.length} processed arrivals`);
+  return arrivalsWithLineInfo;
 }
 
 /**
@@ -162,10 +232,161 @@ export async function findMasterlineCodeByLineName(lineName: string): Promise<st
 }
 
 /**
- * Get line ID from route code by getting the first stop's StopID
+ * Get all lines with ML info - contains line_code to line_id mapping
  */
+export async function getAllLinesWithMLInfo(): Promise<any[]> {
+  try {
+    const response = await makeApiCall<any[]>('webGetLinesWithMLInfo');
+    return response || [];
+  } catch (error) {
+    console.error('Error getting lines with ML info:', error);
+    return [];
+  }
+}
+
+/**
+ * Get all lines with codes, IDs and descriptions from webGetLines
+ * This is the complete mapping from LineCode to LineID with proper line names
+ */
+export async function getAllLinesMapping(): Promise<any[]> {
+  try {
+    const response = await makeApiCall<any[]>('webGetLines');
+    return response || [];
+  } catch (error) {
+    console.error('Error getting all lines mapping:', error);
+    return [];
+  }
+}
+
+/**
+ * Get line information (ID and description) from route code using local mapping file
+ */
+export async function getLineInfoFromRouteCodeLocal(routeCode: string): Promise<{lineId: string, description: string, descriptionEng: string} | null> {
+  try {
+    console.log(`🔍 Looking up route code ${routeCode} in local mapping...`);
+    
+    // Use the imported mapping data instead of fetch
+    const lines = routeMapping;
+    console.log(`📚 Loaded ${lines.length} lines from mapping file`);
+    
+    // Find line that contains our route code in RouteCodes array
+    const matchingLine = lines.find((line: any) => 
+      line.RouteCodes && line.RouteCodes.includes(routeCode)
+    );
+    
+    if (matchingLine) {
+      console.log(`✅ Found line for route ${routeCode}: Line ${matchingLine.LineID} (LineCode: ${matchingLine.LineCode})`);
+      
+      // Get description from webGetLines API
+      const lineDetails = await getAllLinesMapping();
+      const lineDetail = lineDetails.find((detail: any) => detail.LineCode === matchingLine.LineCode);
+      
+      const result = {
+        lineId: matchingLine.LineID,
+        description: lineDetail?.LineDescr || `Γραμμή ${matchingLine.LineID}`,
+        descriptionEng: lineDetail?.LineDescrEng || `Line ${matchingLine.LineID}`
+      };
+      
+      console.log(`📋 Returning line info:`, result);
+      return result;
+    }
+    
+    console.log(`⚠️ No line found for route code: ${routeCode}`);
+    return null;
+  } catch (error) {
+    console.error('Error getting line info from route code (local):', error);
+    return null;
+  }
+}
+
+/**
+ * Get line information (ID and description) from route code using webGetLines
+ */
+export async function getLineInfoFromRouteCode(routeCode: string): Promise<{lineId: string, description: string, descriptionEng: string} | null> {
+  try {
+    console.log(`🚌 Getting line info for route code: ${routeCode}`);
+    
+    // First try the local mapping file (more comprehensive for route codes)
+    const localResult = await getLineInfoFromRouteCodeLocal(routeCode);
+    if (localResult) {
+      console.log(`🎯 Local mapping succeeded for ${routeCode}`);
+      return localResult;
+    }
+    
+    console.log(`🔄 Local mapping failed, trying webGetLines API for ${routeCode}`);
+    
+    // Fallback to webGetLines API
+    const lines = await getAllLinesMapping();
+    
+    // Find line that matches our route code
+    const matchingLine = lines.find((line: any) => line.LineCode === routeCode);
+    
+    if (matchingLine) {
+      console.log(`✅ WebGetLines found match for ${routeCode}: ${matchingLine.LineID}`);
+      return {
+        lineId: matchingLine.LineID,
+        description: matchingLine.LineDescr,
+        descriptionEng: matchingLine.LineDescrEng
+      };
+    }
+    
+    console.log(`❌ No line found for route code: ${routeCode} in any mapping`);
+    return null;
+  } catch (error) {
+    console.error('Error getting line info from route code:', error);
+    return null;
+  }
+}
+
+/**
+ * Get correct line ID from route code using webGetLinesWithMLInfo
+ */
+export async function getCorrectLineId(routeCode: string): Promise<string | null> {
+  try {
+    // Get all lines with ML info
+    const lines = await getAllLinesWithMLInfo();
+    
+    // Find line that matches our route code
+    const matchingLine = lines.find(line => line.line_code === routeCode);
+    
+    if (matchingLine) {
+      console.log(`✅ Found line for ${routeCode}: ${matchingLine.line_id} - ${matchingLine.line_descr}`);
+      return matchingLine.line_id;
+    }
+    
+    console.log(`⚠️ No line found for route code: ${routeCode}`);
+    
+    // Fallback: try to extract from route description
+    const routeResponse = await makeApiCall<any[]>('getRouteName', { routeCode });
+    if (routeResponse && routeResponse.length > 0) {
+      const routeDescription = routeResponse[0].route_descr;
+      const numberMatch = routeDescription.match(/^(\d+)/);
+      if (numberMatch) {
+        return numberMatch[1];
+      }
+    }
+    
+    return routeCode;
+  } catch (error) {
+    console.error('Error getting correct line ID:', error);
+    return null;
+  }
+}
 export async function getLineIdFromRoute(routeCode: string): Promise<string | null> {
   try {
+    // First try to get route description which contains the line number
+    const routeResponse = await makeApiCall<any[]>('getRouteName', { routeCode });
+    
+    if (routeResponse && routeResponse.length > 0) {
+      const routeDescription = routeResponse[0].route_descr;
+      
+      // Try to extract line number from route description (e.g., "509 - ΠΕΙΡΑΙΑΣ ΒΟΥΛΑ" → "509")
+      const numberMatch = routeDescription.match(/^(\d+)/);
+      if (numberMatch) {
+        return numberMatch[1];
+      }
+    }
+    
     // Get stops for this route - the StopID will be our LineID
     const stops = await makeApiCall<BusStop[]>('webGetStops', { routeCode });
     
@@ -245,17 +466,19 @@ export async function getStopArrivalsWithLineNames(stopCode: string): Promise<Pr
         lineName: enhancedInfo.line_id_gr || enhancedInfo.line_id,
         lineDescription: enhancedInfo.line_descr,
         startingPoint: enhancedInfo.afetiria,
-        endPoint: enhancedInfo.terma
+        endPoint: enhancedInfo.terma,
+        route: `${enhancedInfo.afetiria} → ${enhancedInfo.terma}`
       };
     } else {
-      // Fallback to basic line ID
-      const lineId = await getLineIdFromRoute(arrival.routeCode);
+      // Use the new correct function that maps route_code to line_id
+      const lineId = await getCorrectLineId(arrival.routeCode);
       return {
         ...arrival,
         lineName: lineId || arrival.routeCode,
         lineDescription: arrival.destination,
         startingPoint: 'Άγνωστο',
-        endPoint: arrival.destination
+        endPoint: arrival.destination,
+        route: arrival.destination.replace(' - ', ' → ')
       };
     }
   }));
@@ -271,16 +494,33 @@ export async function getNearestStops(lat: number, lng: number): Promise<Process
   
   if (!stops) return [];
   
-  return stops.map(stop => ({
-    code: stop.StopCode,
-    name: stop.StopDescr,
-    nameEng: stop.StopDescrEng,
-    coordinates: {
-      lat: parseFloat(stop.StopLat),
-      lng: parseFloat(stop.StopLng)
-    },
-    distance: stop.Distance ? parseFloat(stop.Distance) : undefined
-  }));
+  return stops.map(stop => {
+    const stopLat = parseFloat(stop.StopLat);
+    const stopLng = parseFloat(stop.StopLng);
+    
+    // Use API distance if available, otherwise calculate manually
+    let distance: number;
+    if (stop.Distance) {
+      // API provides distance in km, convert to meters
+      distance = Math.round(parseFloat(stop.Distance) * 1000);
+      console.log(`API distance for ${stop.StopDescr}: ${stop.Distance}km = ${distance}m`);
+    } else {
+      // Calculate distance manually using Haversine formula
+      distance = Math.round(calculateDistance(lat, lng, stopLat, stopLng) * 1000);
+      console.log(`Calculated distance for ${stop.StopDescr}: ${distance}m`);
+    }
+    
+    return {
+      code: stop.StopCode,
+      name: stop.StopDescr,
+      nameEng: stop.StopDescrEng,
+      coordinates: {
+        lat: stopLat,
+        lng: stopLng
+      },
+      distance: distance
+    };
+  });
 }
 
 /**

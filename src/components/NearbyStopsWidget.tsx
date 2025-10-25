@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { getNearestStops, getStopArrivalsWithLineNames, formatArrivalTime } from '../utils/oasa-api-examples';
+import { getNearestStops, getStopArrivalsWithProperLineNames, formatArrivalTime } from '../utils/oasa-api-examples';
 import type { ProcessedBusStop, ProcessedStopArrivalWithLine } from '../types/oasa-api.types';
 
 interface NearbyStopsWidgetProps {
@@ -19,14 +19,21 @@ export default function NearbyStopsWidget({ userLocation }: NearbyStopsWidgetPro
 
   // Load nearby stops when location is available
   useEffect(() => {
-    if (!userLocation) return;
+    console.log('NearbyStopsWidget: userLocation changed:', userLocation);
+    if (!userLocation) {
+      console.log('No user location available');
+      return;
+    }
 
     const loadNearbyStops = async () => {
+      console.log('Loading nearby stops for location:', userLocation);
       setLoading(true);
       setError(null);
       
       try {
         const nearbyStops = await getNearestStops(userLocation.lat, userLocation.lng);
+        console.log('Found nearby stops:', nearbyStops);
+        console.log('Stops with distances:', nearbyStops.map(s => ({ name: s.name, distance: s.distance })));
         
         // Take first 8 stops and initialize with empty arrivals
         const stopsWithArrivals: StopWithArrivals[] = nearbyStops.slice(0, 8).map(stop => ({
@@ -37,8 +44,8 @@ export default function NearbyStopsWidget({ userLocation }: NearbyStopsWidgetPro
         
         setStops(stopsWithArrivals);
       } catch (err) {
-        setError('Σφάλμα κατά τη φόρτωση κοντινών στάσεων');
         console.error('Error loading nearby stops:', err);
+        setError('Σφάλμα κατά τη φόρτωση κοντινών στάσεων');
       } finally {
         setLoading(false);
       }
@@ -58,7 +65,7 @@ export default function NearbyStopsWidget({ userLocation }: NearbyStopsWidgetPro
     );
 
     try {
-      const arrivals = await getStopArrivalsWithLineNames(stopCode);
+      const arrivals = await getStopArrivalsWithProperLineNames(stopCode);
       setStops(current => 
         current.map(stop => 
           stop.code === stopCode 
@@ -154,7 +161,11 @@ export default function NearbyStopsWidget({ userLocation }: NearbyStopsWidgetPro
               <h3 className="stop-name">{stop.name}</h3>
               <div className="stop-meta">
                 <span className="stop-distance">
-                  📏 {stop.distance ? `${Math.round(stop.distance * 1000)}μ` : 'N/A'}
+                  📏 {stop.distance ? (
+                    stop.distance > 1000 
+                      ? `${(stop.distance / 1000).toFixed(1)}km` 
+                      : `${Math.round(stop.distance)}μ`
+                  ) : 'N/A'}
                 </span>
                 <span className="stop-code">#{stop.code}</span>
               </div>
@@ -174,7 +185,7 @@ export default function NearbyStopsWidget({ userLocation }: NearbyStopsWidgetPro
                     {stop.arrivals.map((arrival, index) => (
                       <div key={index} className="arrival-item enhanced">
                         <div className="arrival-header">
-                          <span className="bus-number">🚌 {arrival.lineName}</span>
+                          <span className="bus-number">🚌 {arrival.lineName}</span> 
                           <span className="arrival-time">
                             ⏱️ {formatArrivalTime(arrival.minutesUntilArrival || 0)}
                           </span>
@@ -182,7 +193,7 @@ export default function NearbyStopsWidget({ userLocation }: NearbyStopsWidgetPro
                         <div className="arrival-details">
                           <div className="line-description">{arrival.lineDescription}</div>
                           <div className="route-info">
-                            <span className="route-points">📍 {arrival.startingPoint} → {arrival.endPoint}</span>
+                            <span className="route-points">📍 {arrival.route}</span>
                           </div>
                         </div>
                       </div>

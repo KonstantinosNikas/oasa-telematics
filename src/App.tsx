@@ -15,18 +15,38 @@ export default function App() {
 
   // Get user location on mount
   useEffect(() => {
+    console.log('App: Requesting user location...');
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition(
         (position) => {
+          console.log('App: Got user location:', position.coords);
           setUserLocation({
             lat: position.coords.latitude,
             lng: position.coords.longitude
           });
         },
         (error) => {
-          console.error('Geolocation error:', error);
+          console.error('App: Geolocation error:', error);
+          // Set a default location (Athens center) for testing
+          console.log('App: Setting default location (Athens)');
+          setUserLocation({
+            lat: 37.9838, // Athens center
+            lng: 23.7275
+          });
+        },
+        {
+          enableHighAccuracy: true,
+          timeout: 10000,
+          maximumAge: 300000 // 5 minutes
         }
       );
+    } else {
+      console.error('Geolocation is not supported by this browser');
+      // Set default location
+      setUserLocation({
+        lat: 37.9838,
+        lng: 23.7275
+      });
     }
   }, []);
 

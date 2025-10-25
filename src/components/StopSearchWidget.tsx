@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { getStopDetails, getStopArrivalsWithLineNames, formatArrivalTime } from '../utils/oasa-api-examples';
+import { getStopDetails, getStopArrivalsWithProperLineNames, formatArrivalTime } from '../utils/oasa-api-examples';
 import type { ProcessedStopArrivalWithLine, ProcessedBusStop } from '../types/oasa-api.types';
 
 export default function StopSearchWidget() {
@@ -35,7 +35,7 @@ export default function StopSearchWidget() {
       // Load stop details and arrivals in parallel
       const [details, arrivalsData] = await Promise.all([
         getStopDetails(code),
-        getStopArrivalsWithLineNames(code)
+        getStopArrivalsWithProperLineNames(code)
       ]);
 
       if (!details) {
@@ -57,7 +57,7 @@ export default function StopSearchWidget() {
     if (!stopCode) return;
     
     try {
-      const arrivalsData = await getStopArrivalsWithLineNames(stopCode);
+      const arrivalsData = await getStopArrivalsWithProperLineNames(stopCode);
       setArrivals(arrivalsData);
     } catch (err) {
       console.error('Error refreshing arrivals:', err);
@@ -181,7 +181,7 @@ export default function StopSearchWidget() {
                     <div className="arrival-details">
                       <div className="line-description">{arrival.lineDescription}</div>
                       <div className="route-info">
-                        <span className="route-points">📍 {arrival.startingPoint} → {arrival.endPoint}</span>
+                        <span className="route-points">📍 {arrival.route}</span>
                       </div>
                     </div>
                   </div>
