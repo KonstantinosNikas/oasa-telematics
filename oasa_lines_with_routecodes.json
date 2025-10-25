@@ -1,0 +1,3466 @@
+[
+  {
+    "LineCode": "1151",
+    "LineID": "021",
+    "RouteCodes": [
+      "2484"
+    ]
+  },
+  {
+    "LineCode": "1574",
+    "LineID": "021",
+    "RouteCodes": [
+      "4198"
+    ]
+  },
+  {
+    "LineCode": "1575",
+    "LineID": "021",
+    "RouteCodes": [
+      "4199"
+    ]
+  },
+  {
+    "LineCode": "1578",
+    "LineID": "022",
+    "RouteCodes": [
+      "4213"
+    ]
+  },
+  {
+    "LineCode": "1579",
+    "LineID": "022",
+    "RouteCodes": [
+      "4214"
+    ]
+  },
+  {
+    "LineCode": "1375",
+    "LineID": "022",
+    "RouteCodes": [
+      "3494"
+    ]
+  },
+  {
+    "LineCode": "750",
+    "LineID": "024",
+    "RouteCodes": [
+      "2640"
+    ]
+  },
+  {
+    "LineCode": "817",
+    "LineID": "025",
+    "RouteCodes": [
+      "1797",
+      "5562"
+    ]
+  },
+  {
+    "LineCode": "818",
+    "LineID": "026",
+    "RouteCodes": [
+      "1799",
+      "5563"
+    ]
+  },
+  {
+    "LineCode": "1669",
+    "LineID": "031",
+    "RouteCodes": [
+      "4689",
+      "4690"
+    ]
+  },
+  {
+    "LineCode": "1113",
+    "LineID": "032",
+    "RouteCodes": [
+      "2780",
+      "2781"
+    ]
+  },
+  {
+    "LineCode": "816",
+    "LineID": "035",
+    "RouteCodes": [
+      "2953",
+      "4538"
+    ]
+  },
+  {
+    "LineCode": "804",
+    "LineID": "036",
+    "RouteCodes": [
+      "4948"
+    ]
+  },
+  {
+    "LineCode": "1219",
+    "LineID": "036",
+    "RouteCodes": [
+      "3093"
+    ]
+  },
+  {
+    "LineCode": "1220",
+    "LineID": "036",
+    "RouteCodes": [
+      "4949"
+    ]
+  },
+  {
+    "LineCode": "938",
+    "LineID": "040",
+    "RouteCodes": [
+      "5512",
+      "5535",
+      "5513"
+    ]
+  },
+  {
+    "LineCode": "831",
+    "LineID": "046",
+    "RouteCodes": [
+      "5330",
+      "1821"
+    ]
+  },
+  {
+    "LineCode": "819",
+    "LineID": "049",
+    "RouteCodes": [
+      "2995",
+      "3086"
+    ]
+  },
+  {
+    "LineCode": "1671",
+    "LineID": "051",
+    "RouteCodes": [
+      "4737"
+    ]
+  },
+  {
+    "LineCode": "1523",
+    "LineID": "051",
+    "RouteCodes": [
+      "3967"
+    ]
+  },
+  {
+    "LineCode": "1524",
+    "LineID": "051",
+    "RouteCodes": [
+      "3968"
+    ]
+  },
+  {
+    "LineCode": "1520",
+    "LineID": "052",
+    "RouteCodes": [
+      "4570"
+    ]
+  },
+  {
+    "LineCode": "1556",
+    "LineID": "054",
+    "RouteCodes": [
+      "5361"
+    ]
+  },
+  {
+    "LineCode": "824",
+    "LineID": "057",
+    "RouteCodes": [
+      "1810"
+    ]
+  },
+  {
+    "LineCode": "1376",
+    "LineID": "060",
+    "RouteCodes": [
+      "3447"
+    ]
+  },
+  {
+    "LineCode": "1760",
+    "LineID": "1",
+    "RouteCodes": [
+      "5529",
+      "5530"
+    ]
+  },
+  {
+    "LineCode": "1077",
+    "LineID": "10",
+    "RouteCodes": [
+      "5510",
+      "5511"
+    ]
+  },
+  {
+    "LineCode": "939",
+    "LineID": "101",
+    "RouteCodes": [
+      "1953",
+      "1954"
+    ]
+  },
+  {
+    "LineCode": "1026",
+    "LineID": "106",
+    "RouteCodes": [
+      "5331"
+    ]
+  },
+  {
+    "LineCode": "1221",
+    "LineID": "106",
+    "RouteCodes": [
+      "2759"
+    ]
+  },
+  {
+    "LineCode": "1449",
+    "LineID": "109",
+    "RouteCodes": [
+      "5047"
+    ]
+  },
+  {
+    "LineCode": "1472",
+    "LineID": "109",
+    "RouteCodes": [
+      "3834"
+    ]
+  },
+  {
+    "LineCode": "1473",
+    "LineID": "109",
+    "RouteCodes": [
+      "5048"
+    ]
+  },
+  {
+    "LineCode": "1079",
+    "LineID": "11",
+    "RouteCodes": [
+      "1995",
+      "4913"
+    ]
+  },
+  {
+    "LineCode": "1700",
+    "LineID": "112",
+    "RouteCodes": [
+      "4987"
+    ]
+  },
+  {
+    "LineCode": "1701",
+    "LineID": "112",
+    "RouteCodes": [
+      "4986"
+    ]
+  },
+  {
+    "LineCode": "1444",
+    "LineID": "115",
+    "RouteCodes": [
+      "3687"
+    ]
+  },
+  {
+    "LineCode": "1008",
+    "LineID": "115",
+    "RouteCodes": [
+      "3256",
+      "2187"
+    ]
+  },
+  {
+    "LineCode": "929",
+    "LineID": "116",
+    "RouteCodes": [
+      "3032",
+      "2159"
+    ]
+  },
+  {
+    "LineCode": "932",
+    "LineID": "117",
+    "RouteCodes": [
+      "3019",
+      "1934"
+    ]
+  },
+  {
+    "LineCode": "1080",
+    "LineID": "12",
+    "RouteCodes": [
+      "5086",
+      "3530"
+    ]
+  },
+  {
+    "LineCode": "940",
+    "LineID": "120",
+    "RouteCodes": [
+      "3373",
+      "5478",
+      "3375"
+    ]
+  },
+  {
+    "LineCode": "1660",
+    "LineID": "122",
+    "RouteCodes": [
+      "4581"
+    ]
+  },
+  {
+    "LineCode": "1539",
+    "LineID": "122",
+    "RouteCodes": [
+      "4019",
+      "4020"
+    ]
+  },
+  {
+    "LineCode": "1534",
+    "LineID": "122Θ",
+    "RouteCodes": [
+      "4011"
+    ]
+  },
+  {
+    "LineCode": "1535",
+    "LineID": "122Θ",
+    "RouteCodes": [
+      "4012"
+    ]
+  },
+  {
+    "LineCode": "1728",
+    "LineID": "122Θ",
+    "RouteCodes": [
+      "5172"
+    ]
+  },
+  {
+    "LineCode": "1516",
+    "LineID": "123",
+    "RouteCodes": [
+      "3955"
+    ]
+  },
+  {
+    "LineCode": "1124",
+    "LineID": "123",
+    "RouteCodes": [
+      "2493"
+    ]
+  },
+  {
+    "LineCode": "1486",
+    "LineID": "124",
+    "RouteCodes": [
+      "4047",
+      "4048",
+      "5479"
+    ]
+  },
+  {
+    "LineCode": "1027",
+    "LineID": "126",
+    "RouteCodes": [
+      "5332",
+      "5333"
+    ]
+  },
+  {
+    "LineCode": "927",
+    "LineID": "128",
+    "RouteCodes": [
+      "1928",
+      "5481"
+    ]
+  },
+  {
+    "LineCode": "1582",
+    "LineID": "128",
+    "RouteCodes": [
+      "4225"
+    ]
+  },
+  {
+    "LineCode": "1583",
+    "LineID": "128",
+    "RouteCodes": [
+      "4226"
+    ]
+  },
+  {
+    "LineCode": "851",
+    "LineID": "130",
+    "RouteCodes": [
+      "5514"
+    ]
+  },
+  {
+    "LineCode": "1175",
+    "LineID": "131",
+    "RouteCodes": [
+      "2560"
+    ]
+  },
+  {
+    "LineCode": "1584",
+    "LineID": "131",
+    "RouteCodes": [
+      "4227"
+    ]
+  },
+  {
+    "LineCode": "1031",
+    "LineID": "136",
+    "RouteCodes": [
+      "5284"
+    ]
+  },
+  {
+    "LineCode": "1030",
+    "LineID": "137",
+    "RouteCodes": [
+      "5285"
+    ]
+  },
+  {
+    "LineCode": "1078",
+    "LineID": "14 ",
+    "RouteCodes": [
+      "1998",
+      "1997"
+    ]
+  },
+  {
+    "LineCode": "937",
+    "LineID": "140",
+    "RouteCodes": [
+      "3566",
+      "5484",
+      "5043",
+      "5483"
+    ]
+  },
+  {
+    "LineCode": "1032",
+    "LineID": "141",
+    "RouteCodes": [
+      "2552"
+    ]
+  },
+  {
+    "LineCode": "1697",
+    "LineID": "141",
+    "RouteCodes": [
+      "4916"
+    ]
+  },
+  {
+    "LineCode": "1698",
+    "LineID": "141",
+    "RouteCodes": [
+      "4917"
+    ]
+  },
+  {
+    "LineCode": "942",
+    "LineID": "142",
+    "RouteCodes": [
+      "1971"
+    ]
+  },
+  {
+    "LineCode": "1074",
+    "LineID": "15",
+    "RouteCodes": [
+      "4540",
+      "2013"
+    ]
+  },
+  {
+    "LineCode": "1275",
+    "LineID": "15",
+    "RouteCodes": [
+      "3145"
+    ]
+  },
+  {
+    "LineCode": "1588",
+    "LineID": "15",
+    "RouteCodes": [
+      "4242"
+    ]
+  },
+  {
+    "LineCode": "1488",
+    "LineID": "154",
+    "RouteCodes": [
+      "3895"
+    ]
+  },
+  {
+    "LineCode": "1076",
+    "LineID": "16",
+    "RouteCodes": [
+      "2079"
+    ]
+  },
+  {
+    "LineCode": "944",
+    "LineID": "162",
+    "RouteCodes": [
+      "5116"
+    ]
+  },
+  {
+    "LineCode": "924",
+    "LineID": "164",
+    "RouteCodes": [
+      "1925",
+      "4049",
+      "3411",
+      "4050"
+    ]
+  },
+  {
+    "LineCode": "1589",
+    "LineID": "164",
+    "RouteCodes": [
+      "4244"
+    ]
+  },
+  {
+    "LineCode": "1590",
+    "LineID": "164",
+    "RouteCodes": [
+      "4246"
+    ]
+  },
+  {
+    "LineCode": "1591",
+    "LineID": "164",
+    "RouteCodes": [
+      "4249"
+    ]
+  },
+  {
+    "LineCode": "1086",
+    "LineID": "17",
+    "RouteCodes": [
+      "5137"
+    ]
+  },
+  {
+    "LineCode": "1489",
+    "LineID": "171",
+    "RouteCodes": [
+      "3897"
+    ]
+  },
+  {
+    "LineCode": "1537",
+    "LineID": "171",
+    "RouteCodes": [
+      "4015"
+    ]
+  },
+  {
+    "LineCode": "1538",
+    "LineID": "171",
+    "RouteCodes": [
+      "4018"
+    ]
+  },
+  {
+    "LineCode": "1754",
+    "LineID": "171",
+    "RouteCodes": [
+      "5372"
+    ]
+  },
+  {
+    "LineCode": "1085",
+    "LineID": "18",
+    "RouteCodes": [
+      "2027",
+      "2028"
+    ]
+  },
+  {
+    "LineCode": "1084",
+    "LineID": "19",
+    "RouteCodes": [
+      "2029",
+      "2030"
+    ]
+  },
+  {
+    "LineCode": "1381",
+    "LineID": "19Β",
+    "RouteCodes": [
+      "4044"
+    ]
+  },
+  {
+    "LineCode": "1070",
+    "LineID": "2",
+    "RouteCodes": [
+      "5196",
+      "4914"
+    ]
+  },
+  {
+    "LineCode": "1083",
+    "LineID": "20",
+    "RouteCodes": [
+      "3766",
+      "1961"
+    ]
+  },
+  {
+    "LineCode": "1176",
+    "LineID": "201",
+    "RouteCodes": [
+      "3567"
+    ]
+  },
+  {
+    "LineCode": "1592",
+    "LineID": "201",
+    "RouteCodes": [
+      "4280"
+    ]
+  },
+  {
+    "LineCode": "1598",
+    "LineID": "201",
+    "RouteCodes": [
+      "4281"
+    ]
+  },
+  {
+    "LineCode": "1699",
+    "LineID": "203",
+    "RouteCodes": [
+      "4982"
+    ]
+  },
+  {
+    "LineCode": "926",
+    "LineID": "203",
+    "RouteCodes": [
+      "3427"
+    ]
+  },
+  {
+    "LineCode": "946",
+    "LineID": "204",
+    "RouteCodes": [
+      "3428"
+    ]
+  },
+  {
+    "LineCode": "1593",
+    "LineID": "204",
+    "RouteCodes": [
+      "4264"
+    ]
+  },
+  {
+    "LineCode": "1594",
+    "LineID": "204Β",
+    "RouteCodes": [
+      "4265"
+    ]
+  },
+  {
+    "LineCode": "1178",
+    "LineID": "204Β",
+    "RouteCodes": [
+      "3430"
+    ]
+  },
+  {
+    "LineCode": "1729",
+    "LineID": "205",
+    "RouteCodes": [
+      "5181",
+      "5482"
+    ]
+  },
+  {
+    "LineCode": "1730",
+    "LineID": "205",
+    "RouteCodes": [
+      "5182"
+    ]
+  },
+  {
+    "LineCode": "1731",
+    "LineID": "205",
+    "RouteCodes": [
+      "5185"
+    ]
+  },
+  {
+    "LineCode": "1732",
+    "LineID": "205",
+    "RouteCodes": [
+      "5184"
+    ]
+  },
+  {
+    "LineCode": "1595",
+    "LineID": "206",
+    "RouteCodes": [
+      "5314"
+    ]
+  },
+  {
+    "LineCode": "1172",
+    "LineID": "206",
+    "RouteCodes": [
+      "2556"
+    ]
+  },
+  {
+    "LineCode": "1720",
+    "LineID": "209",
+    "RouteCodes": [
+      "5120",
+      "5121"
+    ]
+  },
+  {
+    "LineCode": "1082",
+    "LineID": "21",
+    "RouteCodes": [
+      "3627"
+    ]
+  },
+  {
+    "LineCode": "1721",
+    "LineID": "211",
+    "RouteCodes": [
+      "5122"
+    ]
+  },
+  {
+    "LineCode": "948",
+    "LineID": "212",
+    "RouteCodes": [
+      "1951",
+      "1952"
+    ]
+  },
+  {
+    "LineCode": "1363",
+    "LineID": "214",
+    "RouteCodes": [
+      "5044"
+    ]
+  },
+  {
+    "LineCode": "1033",
+    "LineID": "217",
+    "RouteCodes": [
+      "5515",
+      "5516"
+    ]
+  },
+  {
+    "LineCode": "1035",
+    "LineID": "218",
+    "RouteCodes": [
+      "2810",
+      "2034",
+      "2899"
+    ]
+  },
+  {
+    "LineCode": "1036",
+    "LineID": "219",
+    "RouteCodes": [
+      "2809",
+      "2215"
+    ]
+  },
+  {
+    "LineCode": "949",
+    "LineID": "220",
+    "RouteCodes": [
+      "5369"
+    ]
+  },
+  {
+    "LineCode": "1004",
+    "LineID": "221",
+    "RouteCodes": [
+      "5370"
+    ]
+  },
+  {
+    "LineCode": "1562",
+    "LineID": "221",
+    "RouteCodes": [
+      "5371"
+    ]
+  },
+  {
+    "LineCode": "799",
+    "LineID": "224",
+    "RouteCodes": [
+      "5045",
+      "1754"
+    ]
+  },
+  {
+    "LineCode": "847",
+    "LineID": "227",
+    "RouteCodes": [
+      "3593",
+      "5454",
+      "4783",
+      "5455"
+    ]
+  },
+  {
+    "LineCode": "1034",
+    "LineID": "229",
+    "RouteCodes": [
+      "5536",
+      "5523"
+    ]
+  },
+  {
+    "LineCode": "975",
+    "LineID": "230",
+    "RouteCodes": [
+      "1973",
+      "3596"
+    ]
+  },
+  {
+    "LineCode": "950",
+    "LineID": "235",
+    "RouteCodes": [
+      "3608"
+    ]
+  },
+  {
+    "LineCode": "1173",
+    "LineID": "237",
+    "RouteCodes": [
+      "2557"
+    ]
+  },
+  {
+    "LineCode": "1597",
+    "LineID": "237",
+    "RouteCodes": [
+      "5315"
+    ]
+  },
+  {
+    "LineCode": "1081",
+    "LineID": "24",
+    "RouteCodes": [
+      "1962"
+    ]
+  },
+  {
+    "LineCode": "951",
+    "LineID": "242",
+    "RouteCodes": [
+      "2120",
+      "2267"
+    ]
+  },
+  {
+    "LineCode": "1158",
+    "LineID": "25",
+    "RouteCodes": [
+      "5102"
+    ]
+  },
+  {
+    "LineCode": "1605",
+    "LineID": "25",
+    "RouteCodes": [
+      "4293"
+    ]
+  },
+  {
+    "LineCode": "1369",
+    "LineID": "250",
+    "RouteCodes": [
+      "3388"
+    ]
+  },
+  {
+    "LineCode": "1469",
+    "LineID": "250",
+    "RouteCodes": [
+      "3818"
+    ]
+  },
+  {
+    "LineCode": "952",
+    "LineID": "250",
+    "RouteCodes": [
+      "2108"
+    ]
+  },
+  {
+    "LineCode": "1068",
+    "LineID": "3",
+    "RouteCodes": [
+      "1989",
+      "1990"
+    ]
+  },
+  {
+    "LineCode": "885",
+    "LineID": "300",
+    "RouteCodes": [
+      "1898"
+    ]
+  },
+  {
+    "LineCode": "1599",
+    "LineID": "300",
+    "RouteCodes": [
+      "4284"
+    ]
+  },
+  {
+    "LineCode": "1766",
+    "LineID": "301",
+    "RouteCodes": [
+      "5585",
+      "5586"
+    ]
+  },
+  {
+    "LineCode": "1162",
+    "LineID": "301",
+    "RouteCodes": [
+      "5607",
+      "5608"
+    ]
+  },
+  {
+    "LineCode": "1415",
+    "LineID": "301",
+    "RouteCodes": [
+      "3587"
+    ]
+  },
+  {
+    "LineCode": "1165",
+    "LineID": "301Β",
+    "RouteCodes": [
+      "2545",
+      "3275",
+      "2544",
+      "3267"
+    ]
+  },
+  {
+    "LineCode": "1409",
+    "LineID": "302",
+    "RouteCodes": [
+      "3588"
+    ]
+  },
+  {
+    "LineCode": "1039",
+    "LineID": "302",
+    "RouteCodes": [
+      "3450"
+    ]
+  },
+  {
+    "LineCode": "953",
+    "LineID": "304",
+    "RouteCodes": [
+      "2055",
+      "2056"
+    ]
+  },
+  {
+    "LineCode": "954",
+    "LineID": "305",
+    "RouteCodes": [
+      "2037",
+      "2036"
+    ]
+  },
+  {
+    "LineCode": "1042",
+    "LineID": "306",
+    "RouteCodes": [
+      "2427",
+      "4142"
+    ]
+  },
+  {
+    "LineCode": "1410",
+    "LineID": "306",
+    "RouteCodes": [
+      "3592"
+    ]
+  },
+  {
+    "LineCode": "1411",
+    "LineID": "306",
+    "RouteCodes": [
+      "3946"
+    ]
+  },
+  {
+    "LineCode": "1041",
+    "LineID": "307",
+    "RouteCodes": [
+      "2513",
+      "5069",
+      "3984",
+      "5071"
+    ]
+  },
+  {
+    "LineCode": "955",
+    "LineID": "308",
+    "RouteCodes": [
+      "2059",
+      "2060"
+    ]
+  },
+  {
+    "LineCode": "1525",
+    "LineID": "308",
+    "RouteCodes": [
+      "3974"
+    ]
+  },
+  {
+    "LineCode": "1518",
+    "LineID": "309",
+    "RouteCodes": [
+      "5053"
+    ]
+  },
+  {
+    "LineCode": "1519",
+    "LineID": "309",
+    "RouteCodes": [
+      "5054"
+    ]
+  },
+  {
+    "LineCode": "1006",
+    "LineID": "309",
+    "RouteCodes": [
+      "5335"
+    ]
+  },
+  {
+    "LineCode": "1762",
+    "LineID": "309Β",
+    "RouteCodes": [
+      "5560"
+    ]
+  },
+  {
+    "LineCode": "1763",
+    "LineID": "309Β",
+    "RouteCodes": [
+      "5559"
+    ]
+  },
+  {
+    "LineCode": "1724",
+    "LineID": "310",
+    "RouteCodes": [
+      "5584"
+    ]
+  },
+  {
+    "LineCode": "1688",
+    "LineID": "310",
+    "RouteCodes": [
+      "4861"
+    ]
+  },
+  {
+    "LineCode": "1689",
+    "LineID": "310",
+    "RouteCodes": [
+      "4901"
+    ]
+  },
+  {
+    "LineCode": "1674",
+    "LineID": "310",
+    "RouteCodes": [
+      "4855"
+    ]
+  },
+  {
+    "LineCode": "1681",
+    "LineID": "310",
+    "RouteCodes": [
+      "5334"
+    ]
+  },
+  {
+    "LineCode": "1682",
+    "LineID": "310",
+    "RouteCodes": [
+      "5583"
+    ]
+  },
+  {
+    "LineCode": "1751",
+    "LineID": "311",
+    "RouteCodes": [
+      "5366",
+      "5397"
+    ]
+  },
+  {
+    "LineCode": "1755",
+    "LineID": "311",
+    "RouteCodes": [
+      "5398"
+    ]
+  },
+  {
+    "LineCode": "1679",
+    "LineID": "314",
+    "RouteCodes": [
+      "4825",
+      "4824"
+    ]
+  },
+  {
+    "LineCode": "1690",
+    "LineID": "314",
+    "RouteCodes": [
+      "4872",
+      "4873"
+    ]
+  },
+  {
+    "LineCode": "1691",
+    "LineID": "314",
+    "RouteCodes": [
+      "5476"
+    ]
+  },
+  {
+    "LineCode": "1646",
+    "LineID": "314",
+    "RouteCodes": [
+      "4462",
+      "4463"
+    ]
+  },
+  {
+    "LineCode": "1424",
+    "LineID": "314",
+    "RouteCodes": [
+      "5396"
+    ]
+  },
+  {
+    "LineCode": "1271",
+    "LineID": "314",
+    "RouteCodes": [
+      "4715",
+      "3100"
+    ]
+  },
+  {
+    "LineCode": "1272",
+    "LineID": "314",
+    "RouteCodes": [
+      "4714",
+      "3103"
+    ]
+  },
+  {
+    "LineCode": "1005",
+    "LineID": "316",
+    "RouteCodes": [
+      "5301",
+      "2292"
+    ]
+  },
+  {
+    "LineCode": "1047",
+    "LineID": "319",
+    "RouteCodes": [
+      "5128"
+    ]
+  },
+  {
+    "LineCode": "1425",
+    "LineID": "319",
+    "RouteCodes": [
+      "3620"
+    ]
+  },
+  {
+    "LineCode": "1426",
+    "LineID": "319",
+    "RouteCodes": [
+      "5127"
+    ]
+  },
+  {
+    "LineCode": "1503",
+    "LineID": "319",
+    "RouteCodes": [
+      "3920"
+    ]
+  },
+  {
+    "LineCode": "1768",
+    "LineID": "319",
+    "RouteCodes": [
+      "5612"
+    ]
+  },
+  {
+    "LineCode": "1045",
+    "LineID": "323",
+    "RouteCodes": [
+      "3342"
+    ]
+  },
+  {
+    "LineCode": "1129",
+    "LineID": "324",
+    "RouteCodes": [
+      "5609"
+    ]
+  },
+  {
+    "LineCode": "1223",
+    "LineID": "326",
+    "RouteCodes": [
+      "2770"
+    ]
+  },
+  {
+    "LineCode": "1043",
+    "LineID": "330",
+    "RouteCodes": [
+      "5572"
+    ]
+  },
+  {
+    "LineCode": "1517",
+    "LineID": "330",
+    "RouteCodes": [
+      "5052"
+    ]
+  },
+  {
+    "LineCode": "1071",
+    "LineID": "4",
+    "RouteCodes": [
+      "2024",
+      "4915"
+    ]
+  },
+  {
+    "LineCode": "1693",
+    "LineID": "400",
+    "RouteCodes": [
+      "5231",
+      "5232",
+      "4939",
+      "5202"
+    ]
+  },
+  {
+    "LineCode": "1050",
+    "LineID": "402",
+    "RouteCodes": [
+      "2068",
+      "2069"
+    ]
+  },
+  {
+    "LineCode": "802",
+    "LineID": "405",
+    "RouteCodes": [
+      "2617"
+    ]
+  },
+  {
+    "LineCode": "1413",
+    "LineID": "405",
+    "RouteCodes": [
+      "3711"
+    ]
+  },
+  {
+    "LineCode": "1414",
+    "LineID": "405",
+    "RouteCodes": [
+      "3713"
+    ]
+  },
+  {
+    "LineCode": "1326",
+    "LineID": "406",
+    "RouteCodes": [
+      "4666"
+    ]
+  },
+  {
+    "LineCode": "1327",
+    "LineID": "407",
+    "RouteCodes": [
+      "3252",
+      "3254"
+    ]
+  },
+  {
+    "LineCode": "1357",
+    "LineID": "409",
+    "RouteCodes": [
+      "4705"
+    ]
+  },
+  {
+    "LineCode": "1670",
+    "LineID": "409",
+    "RouteCodes": [
+      "4712"
+    ]
+  },
+  {
+    "LineCode": "1379",
+    "LineID": "410",
+    "RouteCodes": [
+      "3456"
+    ]
+  },
+  {
+    "LineCode": "1380",
+    "LineID": "410",
+    "RouteCodes": [
+      "3457"
+    ]
+  },
+  {
+    "LineCode": "1370",
+    "LineID": "410",
+    "RouteCodes": [
+      "3394"
+    ]
+  },
+  {
+    "LineCode": "1190",
+    "LineID": "410",
+    "RouteCodes": [
+      "2615"
+    ]
+  },
+  {
+    "LineCode": "846",
+    "LineID": "410",
+    "RouteCodes": [
+      "1963"
+    ]
+  },
+  {
+    "LineCode": "1053",
+    "LineID": "411",
+    "RouteCodes": [
+      "2835",
+      "2326"
+    ]
+  },
+  {
+    "LineCode": "1567",
+    "LineID": "411",
+    "RouteCodes": [
+      "4167"
+    ]
+  },
+  {
+    "LineCode": "1576",
+    "LineID": "411",
+    "RouteCodes": [
+      "4209"
+    ]
+  },
+  {
+    "LineCode": "1602",
+    "LineID": "416",
+    "RouteCodes": [
+      "4290"
+    ]
+  },
+  {
+    "LineCode": "1603",
+    "LineID": "416",
+    "RouteCodes": [
+      "4291"
+    ]
+  },
+  {
+    "LineCode": "1604",
+    "LineID": "416",
+    "RouteCodes": [
+      "4292"
+    ]
+  },
+  {
+    "LineCode": "1236",
+    "LineID": "416",
+    "RouteCodes": [
+      "2847"
+    ]
+  },
+  {
+    "LineCode": "1237",
+    "LineID": "418",
+    "RouteCodes": [
+      "2848",
+      "2849"
+    ]
+  },
+  {
+    "LineCode": "1164",
+    "LineID": "420",
+    "RouteCodes": [
+      "5173",
+      "5502"
+    ]
+  },
+  {
+    "LineCode": "967",
+    "LineID": "421",
+    "RouteCodes": [
+      "4577",
+      "4508"
+    ]
+  },
+  {
+    "LineCode": "1188",
+    "LineID": "444",
+    "RouteCodes": [
+      "4910"
+    ]
+  },
+  {
+    "LineCode": "1056",
+    "LineID": "444",
+    "RouteCodes": [
+      "4909"
+    ]
+  },
+  {
+    "LineCode": "1055",
+    "LineID": "446",
+    "RouteCodes": [
+      "2169",
+      "2170"
+    ]
+  },
+  {
+    "LineCode": "976",
+    "LineID": "447",
+    "RouteCodes": [
+      "2838",
+      "1986",
+      "3446"
+    ]
+  },
+  {
+    "LineCode": "1059",
+    "LineID": "450",
+    "RouteCodes": [
+      "2072",
+      "3907",
+      "2073"
+    ]
+  },
+  {
+    "LineCode": "1060",
+    "LineID": "451",
+    "RouteCodes": [
+      "2840",
+      "3908"
+    ]
+  },
+  {
+    "LineCode": "1427",
+    "LineID": "451",
+    "RouteCodes": [
+      "3647"
+    ]
+  },
+  {
+    "LineCode": "1429",
+    "LineID": "451",
+    "RouteCodes": [
+      "3648"
+    ]
+  },
+  {
+    "LineCode": "1061",
+    "LineID": "460",
+    "RouteCodes": [
+      "2127",
+      "2128"
+    ]
+  },
+  {
+    "LineCode": "1062",
+    "LineID": "461",
+    "RouteCodes": [
+      "2173",
+      "2797"
+    ]
+  },
+  {
+    "LineCode": "1431",
+    "LineID": "461",
+    "RouteCodes": [
+      "3649"
+    ]
+  },
+  {
+    "LineCode": "1432",
+    "LineID": "461",
+    "RouteCodes": [
+      "3650"
+    ]
+  },
+  {
+    "LineCode": "1072",
+    "LineID": "5",
+    "RouteCodes": [
+      "1992",
+      "1991"
+    ]
+  },
+  {
+    "LineCode": "877",
+    "LineID": "500",
+    "RouteCodes": [
+      "1890",
+      "2783",
+      "1889",
+      "2900"
+    ]
+  },
+  {
+    "LineCode": "977",
+    "LineID": "501",
+    "RouteCodes": [
+      "2229"
+    ]
+  },
+  {
+    "LineCode": "913",
+    "LineID": "503",
+    "RouteCodes": [
+      "4470",
+      "4273",
+      "2188"
+    ]
+  },
+  {
+    "LineCode": "1586",
+    "LineID": "504",
+    "RouteCodes": [
+      "4240"
+    ]
+  },
+  {
+    "LineCode": "914",
+    "LineID": "507",
+    "RouteCodes": [
+      "1968",
+      "1969"
+    ]
+  },
+  {
+    "LineCode": "1187",
+    "LineID": "509",
+    "RouteCodes": [
+      "4955",
+      "4706"
+    ]
+  },
+  {
+    "LineCode": "1205",
+    "LineID": "509",
+    "RouteCodes": [
+      "4957",
+      "4707"
+    ]
+  },
+  {
+    "LineCode": "1212",
+    "LineID": "509",
+    "RouteCodes": [
+      "4958",
+      "4708"
+    ]
+  },
+  {
+    "LineCode": "1685",
+    "LineID": "509Β",
+    "RouteCodes": [
+      "5613",
+      "5614"
+    ]
+  },
+  {
+    "LineCode": "998",
+    "LineID": "522",
+    "RouteCodes": [
+      "5381",
+      "5382"
+    ]
+  },
+  {
+    "LineCode": "997",
+    "LineID": "523",
+    "RouteCodes": [
+      "2994",
+      "2740"
+    ]
+  },
+  {
+    "LineCode": "1001",
+    "LineID": "524",
+    "RouteCodes": [
+      "2289"
+    ]
+  },
+  {
+    "LineCode": "1000",
+    "LineID": "526",
+    "RouteCodes": [
+      "4741"
+    ]
+  },
+  {
+    "LineCode": "978",
+    "LineID": "527",
+    "RouteCodes": [
+      "2230"
+    ]
+  },
+  {
+    "LineCode": "999",
+    "LineID": "530",
+    "RouteCodes": [
+      "3589",
+      "3591",
+      "3909",
+      "3590",
+      "3910"
+    ]
+  },
+  {
+    "LineCode": "917",
+    "LineID": "535",
+    "RouteCodes": [
+      "4489"
+    ]
+  },
+  {
+    "LineCode": "1260",
+    "LineID": "535Α",
+    "RouteCodes": [
+      "5491"
+    ]
+  },
+  {
+    "LineCode": "916",
+    "LineID": "536",
+    "RouteCodes": [
+      "4196",
+      "4197"
+    ]
+  },
+  {
+    "LineCode": "904",
+    "LineID": "537",
+    "RouteCodes": [
+      "4537",
+      "4559"
+    ]
+  },
+  {
+    "LineCode": "1480",
+    "LineID": "537",
+    "RouteCodes": [
+      "4927",
+      "4928"
+    ]
+  },
+  {
+    "LineCode": "979",
+    "LineID": "541",
+    "RouteCodes": [
+      "2117"
+    ]
+  },
+  {
+    "LineCode": "1623",
+    "LineID": "543",
+    "RouteCodes": [
+      "5434"
+    ]
+  },
+  {
+    "LineCode": "1624",
+    "LineID": "543Α",
+    "RouteCodes": [
+      "5435"
+    ]
+  },
+  {
+    "LineCode": "959",
+    "LineID": "550",
+    "RouteCodes": [
+      "4373",
+      "2951"
+    ]
+  },
+  {
+    "LineCode": "836",
+    "LineID": "560",
+    "RouteCodes": [
+      "1829",
+      "1830"
+    ]
+  },
+  {
+    "LineCode": "1073",
+    "LineID": "6",
+    "RouteCodes": [
+      "1987",
+      "1988"
+    ]
+  },
+  {
+    "LineCode": "981",
+    "LineID": "602",
+    "RouteCodes": [
+      "2143",
+      "4654"
+    ]
+  },
+  {
+    "LineCode": "1571",
+    "LineID": "602",
+    "RouteCodes": [
+      "4186"
+    ]
+  },
+  {
+    "LineCode": "1572",
+    "LineID": "602",
+    "RouteCodes": [
+      "4187"
+    ]
+  },
+  {
+    "LineCode": "983",
+    "LineID": "604",
+    "RouteCodes": [
+      "5364"
+    ]
+  },
+  {
+    "LineCode": "822",
+    "LineID": "605",
+    "RouteCodes": [
+      "1806",
+      "2509"
+    ]
+  },
+  {
+    "LineCode": "960",
+    "LineID": "608",
+    "RouteCodes": [
+      "4906",
+      "5346"
+    ]
+  },
+  {
+    "LineCode": "1389",
+    "LineID": "608",
+    "RouteCodes": [
+      "3510",
+      "3511"
+    ]
+  },
+  {
+    "LineCode": "1568",
+    "LineID": "608",
+    "RouteCodes": [
+      "4907",
+      "4178"
+    ]
+  },
+  {
+    "LineCode": "1558",
+    "LineID": "608",
+    "RouteCodes": [
+      "4908"
+    ]
+  },
+  {
+    "LineCode": "1638",
+    "LineID": "610",
+    "RouteCodes": [
+      "4364"
+    ]
+  },
+  {
+    "LineCode": "1639",
+    "LineID": "610",
+    "RouteCodes": [
+      "4365"
+    ]
+  },
+  {
+    "LineCode": "985",
+    "LineID": "610",
+    "RouteCodes": [
+      "2144"
+    ]
+  },
+  {
+    "LineCode": "1063",
+    "LineID": "619",
+    "RouteCodes": [
+      "2219"
+    ]
+  },
+  {
+    "LineCode": "935",
+    "LineID": "622",
+    "RouteCodes": [
+      "5359",
+      "1939"
+    ]
+  },
+  {
+    "LineCode": "984",
+    "LineID": "640",
+    "RouteCodes": [
+      "3198",
+      "2362"
+    ]
+  },
+  {
+    "LineCode": "982",
+    "LineID": "642",
+    "RouteCodes": [
+      "2182"
+    ]
+  },
+  {
+    "LineCode": "1608",
+    "LineID": "642",
+    "RouteCodes": [
+      "4298"
+    ]
+  },
+  {
+    "LineCode": "1640",
+    "LineID": "651",
+    "RouteCodes": [
+      "4368"
+    ]
+  },
+  {
+    "LineCode": "1057",
+    "LineID": "651",
+    "RouteCodes": [
+      "4947"
+    ]
+  },
+  {
+    "LineCode": "1007",
+    "LineID": "653",
+    "RouteCodes": [
+      "2157",
+      "4159"
+    ]
+  },
+  {
+    "LineCode": "1613",
+    "LineID": "653",
+    "RouteCodes": [
+      "4300"
+    ]
+  },
+  {
+    "LineCode": "1244",
+    "LineID": "700",
+    "RouteCodes": [
+      "4370"
+    ]
+  },
+  {
+    "LineCode": "987",
+    "LineID": "701",
+    "RouteCodes": [
+      "4969"
+    ]
+  },
+  {
+    "LineCode": "1022",
+    "LineID": "702",
+    "RouteCodes": [
+      "2295",
+      "3917"
+    ]
+  },
+  {
+    "LineCode": "1435",
+    "LineID": "703",
+    "RouteCodes": [
+      "5229",
+      "3794"
+    ]
+  },
+  {
+    "LineCode": "1765",
+    "LineID": "703",
+    "RouteCodes": [
+      "5579",
+      "5578"
+    ]
+  },
+  {
+    "LineCode": "823",
+    "LineID": "704",
+    "RouteCodes": [
+      "5175"
+    ]
+  },
+  {
+    "LineCode": "986",
+    "LineID": "705",
+    "RouteCodes": [
+      "4970"
+    ]
+  },
+  {
+    "LineCode": "1247",
+    "LineID": "706",
+    "RouteCodes": [
+      "5058"
+    ]
+  },
+  {
+    "LineCode": "1712",
+    "LineID": "706",
+    "RouteCodes": [
+      "5059"
+    ]
+  },
+  {
+    "LineCode": "1713",
+    "LineID": "706",
+    "RouteCodes": [
+      "5060"
+    ]
+  },
+  {
+    "LineCode": "1131",
+    "LineID": "709",
+    "RouteCodes": [
+      "3385"
+    ]
+  },
+  {
+    "LineCode": "1384",
+    "LineID": "711",
+    "RouteCodes": [
+      "3490",
+      "3489"
+    ]
+  },
+  {
+    "LineCode": "1719",
+    "LineID": "712",
+    "RouteCodes": [
+      "5362"
+    ]
+  },
+  {
+    "LineCode": "1707",
+    "LineID": "712",
+    "RouteCodes": [
+      "5211"
+    ]
+  },
+  {
+    "LineCode": "837",
+    "LineID": "719",
+    "RouteCodes": [
+      "3913"
+    ]
+  },
+  {
+    "LineCode": "1373",
+    "LineID": "720",
+    "RouteCodes": [
+      "5356",
+      "5357"
+    ]
+  },
+  {
+    "LineCode": "918",
+    "LineID": "721",
+    "RouteCodes": [
+      "4879"
+    ]
+  },
+  {
+    "LineCode": "867",
+    "LineID": "723",
+    "RouteCodes": [
+      "4189",
+      "4413"
+    ]
+  },
+  {
+    "LineCode": "1064",
+    "LineID": "724",
+    "RouteCodes": [
+      "2447"
+    ]
+  },
+  {
+    "LineCode": "1133",
+    "LineID": "725",
+    "RouteCodes": [
+      "4328"
+    ]
+  },
+  {
+    "LineCode": "1436",
+    "LineID": "725",
+    "RouteCodes": [
+      "4358"
+    ]
+  },
+  {
+    "LineCode": "1134",
+    "LineID": "726",
+    "RouteCodes": [
+      "2654"
+    ]
+  },
+  {
+    "LineCode": "1147",
+    "LineID": "727",
+    "RouteCodes": [
+      "2477"
+    ]
+  },
+  {
+    "LineCode": "1378",
+    "LineID": "727",
+    "RouteCodes": [
+      "4036"
+    ]
+  },
+  {
+    "LineCode": "1513",
+    "LineID": "727",
+    "RouteCodes": [
+      "4897"
+    ]
+  },
+  {
+    "LineCode": "1505",
+    "LineID": "728",
+    "RouteCodes": [
+      "4401"
+    ]
+  },
+  {
+    "LineCode": "1510",
+    "LineID": "728",
+    "RouteCodes": [
+      "4402"
+    ]
+  },
+  {
+    "LineCode": "1438",
+    "LineID": "728",
+    "RouteCodes": [
+      "4403"
+    ]
+  },
+  {
+    "LineCode": "905",
+    "LineID": "728",
+    "RouteCodes": [
+      "4409",
+      "4530"
+    ]
+  },
+  {
+    "LineCode": "989",
+    "LineID": "730",
+    "RouteCodes": [
+      "2878",
+      "5463",
+      "5464"
+    ]
+  },
+  {
+    "LineCode": "1615",
+    "LineID": "730",
+    "RouteCodes": [
+      "4305"
+    ]
+  },
+  {
+    "LineCode": "845",
+    "LineID": "731",
+    "RouteCodes": [
+      "2445",
+      "4662",
+      "1851",
+      "3468"
+    ]
+  },
+  {
+    "LineCode": "1546",
+    "LineID": "732",
+    "RouteCodes": [
+      "4361",
+      "4362"
+    ]
+  },
+  {
+    "LineCode": "907",
+    "LineID": "733",
+    "RouteCodes": [
+      "2226"
+    ]
+  },
+  {
+    "LineCode": "1560",
+    "LineID": "734",
+    "RouteCodes": [
+      "5094"
+    ]
+  },
+  {
+    "LineCode": "1417",
+    "LineID": "735",
+    "RouteCodes": [
+      "5131"
+    ]
+  },
+  {
+    "LineCode": "1324",
+    "LineID": "740",
+    "RouteCodes": [
+      "3241"
+    ]
+  },
+  {
+    "LineCode": "1325",
+    "LineID": "740",
+    "RouteCodes": [
+      "3245"
+    ]
+  },
+  {
+    "LineCode": "1065",
+    "LineID": "740",
+    "RouteCodes": [
+      "3259"
+    ]
+  },
+  {
+    "LineCode": "990",
+    "LineID": "747",
+    "RouteCodes": [
+      "4971"
+    ]
+  },
+  {
+    "LineCode": "1621",
+    "LineID": "747",
+    "RouteCodes": [
+      "4329"
+    ]
+  },
+  {
+    "LineCode": "1662",
+    "LineID": "747",
+    "RouteCodes": [
+      "4972"
+    ]
+  },
+  {
+    "LineCode": "1764",
+    "LineID": "748",
+    "RouteCodes": [
+      "5575",
+      "5576",
+      "5577"
+    ]
+  },
+  {
+    "LineCode": "1259",
+    "LineID": "749",
+    "RouteCodes": [
+      "4414",
+      "4415"
+    ]
+  },
+  {
+    "LineCode": "1382",
+    "LineID": "750",
+    "RouteCodes": [
+      "3463",
+      "3632"
+    ]
+  },
+  {
+    "LineCode": "886",
+    "LineID": "750",
+    "RouteCodes": [
+      "1899",
+      "4551",
+      "3630",
+      "3631",
+      "4552"
+    ]
+  },
+  {
+    "LineCode": "909",
+    "LineID": "752",
+    "RouteCodes": [
+      "3378",
+      "3379"
+    ]
+  },
+  {
+    "LineCode": "1484",
+    "LineID": "752",
+    "RouteCodes": [
+      "3876",
+      "4880"
+    ]
+  },
+  {
+    "LineCode": "1144",
+    "LineID": "755",
+    "RouteCodes": [
+      "4512",
+      "4513"
+    ]
+  },
+  {
+    "LineCode": "1550",
+    "LineID": "755Β",
+    "RouteCodes": [
+      "4514",
+      "4515"
+    ]
+  },
+  {
+    "LineCode": "1723",
+    "LineID": "790",
+    "RouteCodes": [
+      "5134",
+      "5135"
+    ]
+  },
+  {
+    "LineCode": "1397",
+    "LineID": "800",
+    "RouteCodes": [
+      "4731"
+    ]
+  },
+  {
+    "LineCode": "1114",
+    "LineID": "801",
+    "RouteCodes": [
+      "5074"
+    ]
+  },
+  {
+    "LineCode": "1354",
+    "LineID": "803",
+    "RouteCodes": [
+      "3345",
+      "3477",
+      "4663",
+      "3347",
+      "3478"
+    ]
+  },
+  {
+    "LineCode": "1476",
+    "LineID": "805",
+    "RouteCodes": [
+      "3849"
+    ]
+  },
+  {
+    "LineCode": "995",
+    "LineID": "805",
+    "RouteCodes": [
+      "4603",
+      "4935"
+    ]
+  },
+  {
+    "LineCode": "1401",
+    "LineID": "806",
+    "RouteCodes": [
+      "4822"
+    ]
+  },
+  {
+    "LineCode": "1616",
+    "LineID": "806",
+    "RouteCodes": [
+      "4307"
+    ]
+  },
+  {
+    "LineCode": "861",
+    "LineID": "807",
+    "RouteCodes": [
+      "4820"
+    ]
+  },
+  {
+    "LineCode": "1402",
+    "LineID": "809",
+    "RouteCodes": [
+      "4823"
+    ]
+  },
+  {
+    "LineCode": "1620",
+    "LineID": "809",
+    "RouteCodes": [
+      "4314"
+    ]
+  },
+  {
+    "LineCode": "1650",
+    "LineID": "810",
+    "RouteCodes": [
+      "4918"
+    ]
+  },
+  {
+    "LineCode": "1654",
+    "LineID": "810",
+    "RouteCodes": [
+      "4844"
+    ]
+  },
+  {
+    "LineCode": "1627",
+    "LineID": "811",
+    "RouteCodes": [
+      "4865"
+    ]
+  },
+  {
+    "LineCode": "1453",
+    "LineID": "811",
+    "RouteCodes": [
+      "4866"
+    ]
+  },
+  {
+    "LineCode": "862",
+    "LineID": "811",
+    "RouteCodes": [
+      "4863"
+    ]
+  },
+  {
+    "LineCode": "808",
+    "LineID": "813",
+    "RouteCodes": [
+      "1771",
+      "1770",
+      "2892"
+    ]
+  },
+  {
+    "LineCode": "1652",
+    "LineID": "814",
+    "RouteCodes": [
+      "4481",
+      "4482",
+      "5574"
+    ]
+  },
+  {
+    "LineCode": "934",
+    "LineID": "815",
+    "RouteCodes": [
+      "3087",
+      "1937"
+    ]
+  },
+  {
+    "LineCode": "1037",
+    "LineID": "816",
+    "RouteCodes": [
+      "2811",
+      "2228"
+    ]
+  },
+  {
+    "LineCode": "812",
+    "LineID": "817",
+    "RouteCodes": [
+      "5401",
+      "3041"
+    ]
+  },
+  {
+    "LineCode": "1010",
+    "LineID": "818",
+    "RouteCodes": [
+      "2000"
+    ]
+  },
+  {
+    "LineCode": "1628",
+    "LineID": "818",
+    "RouteCodes": [
+      "4341"
+    ]
+  },
+  {
+    "LineCode": "890",
+    "LineID": "819",
+    "RouteCodes": [
+      "4000",
+      "4023",
+      "5150"
+    ]
+  },
+  {
+    "LineCode": "1399",
+    "LineID": "820",
+    "RouteCodes": [
+      "3576"
+    ]
+  },
+  {
+    "LineCode": "899",
+    "LineID": "821",
+    "RouteCodes": [
+      "1916"
+    ]
+  },
+  {
+    "LineCode": "1209",
+    "LineID": "822",
+    "RouteCodes": [
+      "4932"
+    ]
+  },
+  {
+    "LineCode": "1210",
+    "LineID": "822",
+    "RouteCodes": [
+      "4931"
+    ]
+  },
+  {
+    "LineCode": "1211",
+    "LineID": "822",
+    "RouteCodes": [
+      "2712"
+    ]
+  },
+  {
+    "LineCode": "1067",
+    "LineID": "822",
+    "RouteCodes": [
+      "4930"
+    ]
+  },
+  {
+    "LineCode": "1066",
+    "LineID": "823",
+    "RouteCodes": [
+      "5399"
+    ]
+  },
+  {
+    "LineCode": "1629",
+    "LineID": "823",
+    "RouteCodes": [
+      "4934"
+    ]
+  },
+  {
+    "LineCode": "1631",
+    "LineID": "824",
+    "RouteCodes": [
+      "4344"
+    ]
+  },
+  {
+    "LineCode": "878",
+    "LineID": "824",
+    "RouteCodes": [
+      "1891",
+      "3515"
+    ]
+  },
+  {
+    "LineCode": "857",
+    "LineID": "825",
+    "RouteCodes": [
+      "4625",
+      "4627",
+      "5192"
+    ]
+  },
+  {
+    "LineCode": "1406",
+    "LineID": "826",
+    "RouteCodes": [
+      "3586",
+      "5610"
+    ]
+  },
+  {
+    "LineCode": "1632",
+    "LineID": "826",
+    "RouteCodes": [
+      "4345"
+    ]
+  },
+  {
+    "LineCode": "1633",
+    "LineID": "826",
+    "RouteCodes": [
+      "4346"
+    ]
+  },
+  {
+    "LineCode": "1715",
+    "LineID": "827",
+    "RouteCodes": [
+      "5080"
+    ]
+  },
+  {
+    "LineCode": "1400",
+    "LineID": "828",
+    "RouteCodes": [
+      "4367"
+    ]
+  },
+  {
+    "LineCode": "1661",
+    "LineID": "829",
+    "RouteCodes": [
+      "4583"
+    ]
+  },
+  {
+    "LineCode": "1636",
+    "LineID": "829",
+    "RouteCodes": [
+      "5570"
+    ]
+  },
+  {
+    "LineCode": "1643",
+    "LineID": "829",
+    "RouteCodes": [
+      "5503",
+      "5504"
+    ]
+  },
+  {
+    "LineCode": "1648",
+    "LineID": "830",
+    "RouteCodes": [
+      "4475"
+    ]
+  },
+  {
+    "LineCode": "1655",
+    "LineID": "830",
+    "RouteCodes": [
+      "4518"
+    ]
+  },
+  {
+    "LineCode": "1656",
+    "LineID": "830",
+    "RouteCodes": [
+      "4519"
+    ]
+  },
+  {
+    "LineCode": "1228",
+    "LineID": "831",
+    "RouteCodes": [
+      "2805",
+      "3636"
+    ]
+  },
+  {
+    "LineCode": "874",
+    "LineID": "831",
+    "RouteCodes": [
+      "1886",
+      "4527",
+      "4528",
+      "3637"
+    ]
+  },
+  {
+    "LineCode": "1137",
+    "LineID": "832",
+    "RouteCodes": [
+      "2458",
+      "2646"
+    ]
+  },
+  {
+    "LineCode": "1197",
+    "LineID": "833",
+    "RouteCodes": [
+      "2644",
+      "2758"
+    ]
+  },
+  {
+    "LineCode": "1758",
+    "LineID": "836",
+    "RouteCodes": [
+      "5496",
+      "5497"
+    ]
+  },
+  {
+    "LineCode": "1611",
+    "LineID": "837",
+    "RouteCodes": [
+      "4296"
+    ]
+  },
+  {
+    "LineCode": "1404",
+    "LineID": "837",
+    "RouteCodes": [
+      "3582",
+      "3646",
+      "4526"
+    ]
+  },
+  {
+    "LineCode": "1716",
+    "LineID": "838",
+    "RouteCodes": [
+      "5082",
+      "5083"
+    ]
+  },
+  {
+    "LineCode": "1396",
+    "LineID": "841",
+    "RouteCodes": [
+      "4027"
+    ]
+  },
+  {
+    "LineCode": "1443",
+    "LineID": "841",
+    "RouteCodes": [
+      "4032"
+    ]
+  },
+  {
+    "LineCode": "1440",
+    "LineID": "841",
+    "RouteCodes": [
+      "4030"
+    ]
+  },
+  {
+    "LineCode": "1442",
+    "LineID": "842",
+    "RouteCodes": [
+      "4031"
+    ]
+  },
+  {
+    "LineCode": "1395",
+    "LineID": "842",
+    "RouteCodes": [
+      "4028"
+    ]
+  },
+  {
+    "LineCode": "969",
+    "LineID": "843",
+    "RouteCodes": [
+      "4026",
+      "4003"
+    ]
+  },
+  {
+    "LineCode": "872",
+    "LineID": "845",
+    "RouteCodes": [
+      "4252",
+      "5402"
+    ]
+  },
+  {
+    "LineCode": "1657",
+    "LineID": "846",
+    "RouteCodes": [
+      "4520"
+    ]
+  },
+  {
+    "LineCode": "1649",
+    "LineID": "846",
+    "RouteCodes": [
+      "4476",
+      "4477"
+    ]
+  },
+  {
+    "LineCode": "1651",
+    "LineID": "848",
+    "RouteCodes": [
+      "4479",
+      "4480"
+    ]
+  },
+  {
+    "LineCode": "875",
+    "LineID": "852",
+    "RouteCodes": [
+      "3629",
+      "4395"
+    ]
+  },
+  {
+    "LineCode": "827",
+    "LineID": "855",
+    "RouteCodes": [
+      "1817",
+      "4257",
+      "1816",
+      "4258"
+    ]
+  },
+  {
+    "LineCode": "1477",
+    "LineID": "855",
+    "RouteCodes": [
+      "3850"
+    ]
+  },
+  {
+    "LineCode": "879",
+    "LineID": "856",
+    "RouteCodes": [
+      "1892",
+      "3688",
+      "3625"
+    ]
+  },
+  {
+    "LineCode": "1013",
+    "LineID": "859",
+    "RouteCodes": [
+      "2645",
+      "4387"
+    ]
+  },
+  {
+    "LineCode": "1761",
+    "LineID": "860",
+    "RouteCodes": [
+      "5537",
+      "5538",
+      "5539"
+    ]
+  },
+  {
+    "LineCode": "820",
+    "LineID": "861",
+    "RouteCodes": [
+      "5406",
+      "4565"
+    ]
+  },
+  {
+    "LineCode": "1617",
+    "LineID": "861Β",
+    "RouteCodes": [
+      "5408",
+      "5130"
+    ]
+  },
+  {
+    "LineCode": "996",
+    "LineID": "862",
+    "RouteCodes": [
+      "5403",
+      "2150"
+    ]
+  },
+  {
+    "LineCode": "810",
+    "LineID": "863",
+    "RouteCodes": [
+      "5410",
+      "4545"
+    ]
+  },
+  {
+    "LineCode": "814",
+    "LineID": "864",
+    "RouteCodes": [
+      "5404"
+    ]
+  },
+  {
+    "LineCode": "1270",
+    "LineID": "865",
+    "RouteCodes": [
+      "4604"
+    ]
+  },
+  {
+    "LineCode": "1367",
+    "LineID": "866",
+    "RouteCodes": [
+      "5436",
+      "5499"
+    ]
+  },
+  {
+    "LineCode": "1498",
+    "LineID": "866",
+    "RouteCodes": [
+      "5440"
+    ]
+  },
+  {
+    "LineCode": "1499",
+    "LineID": "866",
+    "RouteCodes": [
+      "5438"
+    ]
+  },
+  {
+    "LineCode": "1504",
+    "LineID": "866",
+    "RouteCodes": [
+      "5439"
+    ]
+  },
+  {
+    "LineCode": "1668",
+    "LineID": "868",
+    "RouteCodes": [
+      "4702",
+      "4703"
+    ]
+  },
+  {
+    "LineCode": "854",
+    "LineID": "871",
+    "RouteCodes": [
+      "4254",
+      "5411"
+    ]
+  },
+  {
+    "LineCode": "1117",
+    "LineID": "871Τ",
+    "RouteCodes": [
+      "5165"
+    ]
+  },
+  {
+    "LineCode": "1544",
+    "LineID": "871Τ",
+    "RouteCodes": [
+      "5421"
+    ]
+  },
+  {
+    "LineCode": "1495",
+    "LineID": "876",
+    "RouteCodes": [
+      "4268"
+    ]
+  },
+  {
+    "LineCode": "1479",
+    "LineID": "876",
+    "RouteCodes": [
+      "4267"
+    ]
+  },
+  {
+    "LineCode": "1481",
+    "LineID": "876",
+    "RouteCodes": [
+      "5414"
+    ]
+  },
+  {
+    "LineCode": "1483",
+    "LineID": "876",
+    "RouteCodes": [
+      "5415"
+    ]
+  },
+  {
+    "LineCode": "991",
+    "LineID": "876",
+    "RouteCodes": [
+      "5412",
+      "5498"
+    ]
+  },
+  {
+    "LineCode": "911",
+    "LineID": "878",
+    "RouteCodes": [
+      "5441",
+      "5416"
+    ]
+  },
+  {
+    "LineCode": "1445",
+    "LineID": "878",
+    "RouteCodes": [
+      "5442"
+    ]
+  },
+  {
+    "LineCode": "912",
+    "LineID": "879",
+    "RouteCodes": [
+      "5108",
+      "5417"
+    ]
+  },
+  {
+    "LineCode": "813",
+    "LineID": "881",
+    "RouteCodes": [
+      "5418",
+      "4827"
+    ]
+  },
+  {
+    "LineCode": "1491",
+    "LineID": "881",
+    "RouteCodes": [
+      "5419",
+      "4829"
+    ]
+  },
+  {
+    "LineCode": "1262",
+    "LineID": "890",
+    "RouteCodes": [
+      "4374",
+      "4376"
+    ]
+  },
+  {
+    "LineCode": "1183",
+    "LineID": "891",
+    "RouteCodes": [
+      "2857"
+    ]
+  },
+  {
+    "LineCode": "844",
+    "LineID": "892",
+    "RouteCodes": [
+      "4406",
+      "5178",
+      "2858",
+      "4407"
+    ]
+  },
+  {
+    "LineCode": "1015",
+    "LineID": "904",
+    "RouteCodes": [
+      "2162"
+    ]
+  },
+  {
+    "LineCode": "882",
+    "LineID": "906",
+    "RouteCodes": [
+      "1895",
+      "4250"
+    ]
+  },
+  {
+    "LineCode": "1641",
+    "LineID": "909",
+    "RouteCodes": [
+      "4369"
+    ]
+  },
+  {
+    "LineCode": "1642",
+    "LineID": "909",
+    "RouteCodes": [
+      "4485",
+      "4372"
+    ]
+  },
+  {
+    "LineCode": "1653",
+    "LineID": "909",
+    "RouteCodes": [
+      "4483",
+      "4484"
+    ]
+  },
+  {
+    "LineCode": "1614",
+    "LineID": "910",
+    "RouteCodes": [
+      "4301"
+    ]
+  },
+  {
+    "LineCode": "1612",
+    "LineID": "910",
+    "RouteCodes": [
+      "5582"
+    ]
+  },
+  {
+    "LineCode": "961",
+    "LineID": "910",
+    "RouteCodes": [
+      "5580"
+    ]
+  },
+  {
+    "LineCode": "1017",
+    "LineID": "911",
+    "RouteCodes": [
+      "5581"
+    ]
+  },
+  {
+    "LineCode": "1471",
+    "LineID": "911Α",
+    "RouteCodes": [
+      "5509"
+    ]
+  },
+  {
+    "LineCode": "883",
+    "LineID": "914",
+    "RouteCodes": [
+      "4287",
+      "4386"
+    ]
+  },
+  {
+    "LineCode": "1634",
+    "LineID": "914",
+    "RouteCodes": [
+      "4356"
+    ]
+  },
+  {
+    "LineCode": "1635",
+    "LineID": "915",
+    "RouteCodes": [
+      "4359"
+    ]
+  },
+  {
+    "LineCode": "1018",
+    "LineID": "915",
+    "RouteCodes": [
+      "3476",
+      "4423"
+    ]
+  },
+  {
+    "LineCode": "962",
+    "LineID": "Α1",
+    "RouteCodes": [
+      "5517",
+      "5518"
+    ]
+  },
+  {
+    "LineCode": "1566",
+    "LineID": "Α1",
+    "RouteCodes": [
+      "5561"
+    ]
+  },
+  {
+    "LineCode": "1020",
+    "LineID": "Α10",
+    "RouteCodes": [
+      "4677",
+      "4678"
+    ]
+  },
+  {
+    "LineCode": "1446",
+    "LineID": "Α10",
+    "RouteCodes": [
+      "3690"
+    ]
+  },
+  {
+    "LineCode": "1447",
+    "LineID": "Α10",
+    "RouteCodes": [
+      "3691"
+    ]
+  },
+  {
+    "LineCode": "1739",
+    "LineID": "Α11",
+    "RouteCodes": [
+      "5270",
+      "5271"
+    ]
+  },
+  {
+    "LineCode": "866",
+    "LineID": "Α13",
+    "RouteCodes": [
+      "1873",
+      "3536"
+    ]
+  },
+  {
+    "LineCode": "840",
+    "LineID": "Α15",
+    "RouteCodes": [
+      "2980",
+      "4664",
+      "1837"
+    ]
+  },
+  {
+    "LineCode": "1421",
+    "LineID": "Α2",
+    "RouteCodes": [
+      "5567",
+      "5566"
+    ]
+  },
+  {
+    "LineCode": "1541",
+    "LineID": "Α2",
+    "RouteCodes": [
+      "5568"
+    ]
+  },
+  {
+    "LineCode": "1542",
+    "LineID": "Α2",
+    "RouteCodes": [
+      "5569"
+    ]
+  },
+  {
+    "LineCode": "1422",
+    "LineID": "Α3",
+    "RouteCodes": [
+      "5349",
+      "5350",
+      "3614"
+    ]
+  },
+  {
+    "LineCode": "1058",
+    "LineID": "Α5",
+    "RouteCodes": [
+      "2138",
+      "3609"
+    ]
+  },
+  {
+    "LineCode": "965",
+    "LineID": "Α7",
+    "RouteCodes": [
+      "2085",
+      "2086"
+    ]
+  },
+  {
+    "LineCode": "1663",
+    "LineID": "Α7",
+    "RouteCodes": [
+      "4622"
+    ]
+  },
+  {
+    "LineCode": "1665",
+    "LineID": "Α7",
+    "RouteCodes": [
+      "4623"
+    ]
+  },
+  {
+    "LineCode": "833",
+    "LineID": "Α8",
+    "RouteCodes": [
+      "1824",
+      "1825"
+    ]
+  },
+  {
+    "LineCode": "1184",
+    "LineID": "Α8",
+    "RouteCodes": [
+      "2598",
+      "2599"
+    ]
+  },
+  {
+    "LineCode": "871",
+    "LineID": "Β1",
+    "RouteCodes": [
+      "5519",
+      "5520",
+      "5521",
+      "5522"
+    ]
+  },
+  {
+    "LineCode": "1021",
+    "LineID": "Β10",
+    "RouteCodes": [
+      "3758",
+      "2137"
+    ]
+  },
+  {
+    "LineCode": "1740",
+    "LineID": "Β11",
+    "RouteCodes": [
+      "5272",
+      "5273"
+    ]
+  },
+  {
+    "LineCode": "1448",
+    "LineID": "Β12",
+    "RouteCodes": [
+      "3693"
+    ]
+  },
+  {
+    "LineCode": "1386",
+    "LineID": "Β12",
+    "RouteCodes": [
+      "3491",
+      "4416"
+    ]
+  },
+  {
+    "LineCode": "903",
+    "LineID": "Β15",
+    "RouteCodes": [
+      "2979",
+      "2204"
+    ]
+  },
+  {
+    "LineCode": "1450",
+    "LineID": "Β2",
+    "RouteCodes": [
+      "4375"
+    ]
+  },
+  {
+    "LineCode": "1564",
+    "LineID": "Β2",
+    "RouteCodes": [
+      "4450"
+    ]
+  },
+  {
+    "LineCode": "1565",
+    "LineID": "Β2",
+    "RouteCodes": [
+      "4162"
+    ]
+  },
+  {
+    "LineCode": "1024",
+    "LineID": "Β5",
+    "RouteCodes": [
+      "2167",
+      "2168"
+    ]
+  },
+  {
+    "LineCode": "1023",
+    "LineID": "Β9",
+    "RouteCodes": [
+      "2042",
+      "2043"
+    ]
+  },
+  {
+    "LineCode": "832",
+    "LineID": "Γ12",
+    "RouteCodes": [
+      "5101"
+    ]
+  },
+  {
+    "LineCode": "1383",
+    "LineID": "Ε14",
+    "RouteCodes": [
+      "3487",
+      "3488"
+    ]
+  },
+  {
+    "LineCode": "1203",
+    "LineID": "Ε90",
+    "RouteCodes": [
+      "5534",
+      "4941"
+    ]
+  },
+  {
+    "LineCode": "993",
+    "LineID": "Χ14",
+    "RouteCodes": [
+      "2184",
+      "2185"
+    ]
+  },
+  {
+    "LineCode": "1222",
+    "LineID": "Χ80",
+    "RouteCodes": [
+      "2763"
+    ]
+  },
+  {
+    "LineCode": "1521",
+    "LineID": "Χ93",
+    "RouteCodes": [
+      "3965",
+      "3966"
+    ]
+  },
+  {
+    "LineCode": "1025",
+    "LineID": "Χ95",
+    "RouteCodes": [
+      "2051",
+      "2052"
+    ]
+  },
+  {
+    "LineCode": "892",
+    "LineID": "Χ96",
+    "RouteCodes": [
+      "5532",
+      "5533"
+    ]
+  },
+  {
+    "LineCode": "1153",
+    "LineID": "Χ96",
+    "RouteCodes": [
+      "3196",
+      "3008"
+    ]
+  },
+  {
+    "LineCode": "1552",
+    "LineID": "Χ97",
+    "RouteCodes": [
+      "5375"
+    ]
+  },
+  {
+    "LineCode": "1553",
+    "LineID": "Χ97",
+    "RouteCodes": [
+      "5376"
+    ]
+  },
+  {
+    "LineCode": "1547",
+    "LineID": "Χ97",
+    "RouteCodes": [
+      "5373"
+    ]
+  },
+  {
+    "LineCode": "1549",
+    "LineID": "Χ97",
+    "RouteCodes": [
+      "5374"
+    ]
+  }
+]
